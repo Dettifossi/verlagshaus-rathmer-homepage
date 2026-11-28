@@ -980,13 +980,12 @@
    "icon": "images/icons/typenblick.png",
    "schild": "Fernrohr",
    "schild_en": "Spyglass",
-   "kurz": "Das Enneagramm-Rätsel mit 100 Persönlichkeiten der Geschichte. Bald verfügbar.",
-   "kurz_en": "The Enneagram puzzle with 100 figures from history. Coming soon.",
-   "kurz_es": "El acertijo del Eneagrama con 100 personalidades de la historia. Disponible pronto.",
-   "kurz_fr": "L’énigme de l’Ennéagramme avec 100 personnalités de l’histoire. Bientôt disponible.",
+   "kurz": "Das Enneagramm-Rätsel mit 100 Persönlichkeiten der Geschichte. Jetzt erhältlich.",
+   "kurz_en": "The Enneagram puzzle with 100 figures from history. Available now.",
+   "kurz_es": "El acertijo del Eneagrama con 100 personalidades de la historia. Ya disponible.",
+   "kurz_fr": "L’énigme de l’Ennéagramme avec 100 personnalités de l’histoire. Disponible dès maintenant.",
    "schild_es": "Catalejo",
    "schild_fr": "Longue-vue",
-   "bald": true,
    "href": "typenblick-app.html",
    "href_en": "type-spotter-app.html"
   }
