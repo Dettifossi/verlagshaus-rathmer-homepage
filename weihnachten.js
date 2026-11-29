@@ -118,9 +118,10 @@
     sk.type = 'button'; sk.className = 'xm-sing'; sk.hidden = true; sk.textContent = '🎤 ' + (en ? 'Sing along' : 'Mitsingen'); sk.setAttribute('aria-expanded', 'false');
     feld.className = 'xm-feld'; feld.hidden = true; feld.setAttribute('role', 'region'); feld.setAttribute('aria-label', en ? 'Lyrics' : 'Liedtext');
     document.body.appendChild(sk); document.body.appendChild(feld);
-    function knopfZeigen() { sk.hidden = !texte || !texte[wahl.value] || !document.documentElement.classList.contains('xm'); if (sk.hidden) zu(); }
+    function knopfZeigen() { sk.hidden = !texte || !document.documentElement.classList.contains('xm'); if (sk.hidden) zu(); }
     function zu() { offen = false; feld.hidden = true; sk.setAttribute('aria-expanded', 'false'); clearInterval(takt); }
     function mitlauf() {
+      if (!zeilen.length) return;
       var t = uhrwerk.ton.currentTime, neu = -1;
       for (var i = 0; i < zeilen.length; i++) if (t >= zeilen[i][0] - .12) neu = i;
       if (neu === aktiv) return;
@@ -132,9 +133,10 @@
     }
     function feldNeu() {
       knopfZeigen(); if (!offen) return;
-      zeilen = texte[wahl.value]; aktiv = -2; feld.textContent = '';
+      zeilen = texte[wahl.value] || []; aktiv = -2; feld.textContent = '';
       var x = document.createElement('button'); x.type = 'button'; x.className = 'xm-feld-zu'; x.textContent = '×'; x.setAttribute('aria-label', en ? 'Close lyrics' : 'Liedtext schließen'); x.onclick = zu; feld.appendChild(x);
       var runde = 0;
+      if (!zeilen.length) { var n = document.createElement('p'); n.className = 'xm-ohne'; n.textContent = en ? 'The lyrics for this song will follow soon.' : 'Der Text zu diesem Lied folgt bald.'; feld.appendChild(n); aktiv = -1; return; }
       zeilen.forEach(function (z) {
         if (z[2] !== runde) { runde = z[2]; var h = document.createElement('h3'); h.textContent = (en ? 'Verse ' : 'Strophe ') + runde; feld.appendChild(h); }
         var p = document.createElement('p'); p.textContent = z[1]; feld.appendChild(p);
