@@ -74,13 +74,23 @@
       ['was-soll-das', 'Was soll das bedeuten', 'Was soll das bedeuten (German carol)'],
       ['jingle-bells', 'Jingle Bells', 'Jingle Bells'],
       ['we-wish-you', 'We Wish You a Merry Christmas', 'We Wish You a Merry Christmas'],
-      ['joy-to-the-world', 'Joy to the World', 'Joy to the World']];
+      ['joy-to-the-world', 'Joy to the World', 'Joy to the World'],
+      ['herbei-o-glaeubigen', 'Adeste Fideles (Herbei, o ihr Gläubigen)', 'O Come, All Ye Faithful'],
+      ['tochter-zion', 'Tochter Zion, freue dich', 'Tochter Zion (German carol)'],
+      ['kommet-ihr-hirten', 'Kommet, ihr Hirten', 'Come, All Ye Shepherds'],
+      ['still-still-still', 'Still, still, still', 'Still, Still, Still'],
+      ['engel-auf-den-feldern', 'Engel auf den Feldern singen', 'Angels We Have Heard on High'],
+      ['hoert-der-engel', 'Hark! The Herald Angels Sing', 'Hark! The Herald Angels Sing'],
+      ['away-in-a-manger', 'Away in a Manger', 'Away in a Manger'],
+      ['ding-dong', 'Ding Dong Merrily on High', 'Ding Dong Merrily on High']];
     var ZEICHEN = { 'stille-nacht': '🌙', 'o-du-froehliche': '✨', 'alle-jahre-wieder': '🎅', 'leise-rieselt': '❄️', 'o-tannenbaum': '🎄', 'es-ist-ein-ros': '🌹', 'ihr-kinderlein': '🐑', 'kling-gloeckchen': '🛎️',
       'suesser-die-glocken': '🔔', 'am-weihnachtsbaume': '🕯️', 'schneefloeckchen': '⛄', 'lasst-uns-froh': '🍪', 'morgen-kommt': '🎁', 'macht-hoch-die-tuer': '👑', 'zu-bethlehem': '🌟', 'was-soll-das': '⭐',
-      'jingle-bells': '🛷', 'we-wish-you': '🧦', 'joy-to-the-world': '👼' };
+      'jingle-bells': '🛷', 'we-wish-you': '🧦', 'joy-to-the-world': '👼',
+      'herbei-o-glaeubigen': '🙏', 'tochter-zion': '🎺', 'kommet-ihr-hirten': '🐏', 'still-still-still': '🌌', 'engel-auf-den-feldern': '🎶', 'hoert-der-engel': '🕊️', 'away-in-a-manger': '🌾', 'ding-dong': '🎊' };
     var ton = document.createElement('audio'); ton.preload = 'none'; ton.loop = true; ton.setAttribute('data-xm', '1');
     var wahl = document.createElement('select'); wahl.className = 'xm-wahl';
-    LIEDER.forEach(function (l) { var o = document.createElement('option'); o.value = l[0]; o.textContent = (ZEICHEN[l[0]] || '✨') + '  ' + (en ? l[2] : l[1]); wahl.appendChild(o); });
+    var gruppe = document.createElement('optgroup'); gruppe.label = en ? '27 carols for 27 types: pick yours' : '27 Lieder für 27 Typen: Suchen Sie sich Ihres aus'; wahl.appendChild(gruppe);
+    LIEDER.forEach(function (l) { var o = document.createElement('option'); o.value = l[0]; o.textContent = (ZEICHEN[l[0]] || '✨') + '  ' + (en ? l[2] : l[1]); gruppe.appendChild(o); });
     var geladen = '';
     return {
       wahl: wahl, ton: ton,
