@@ -49,15 +49,32 @@
 
   /* SPIELUHR: gemeinfreie Weihnachtslieder, eigene Spieluhr-Aufnahmen. Lädt und spielt nur auf Knopfdruck. */
   function spieluhr() {
-    var LIEDER = [['stille-nacht', 'Stille Nacht', 'Silent Night'], ['o-du-froehliche', 'O du fröhliche', 'O du fröhliche (German carol)'], ['alle-jahre-wieder', 'Alle Jahre wieder', 'Alle Jahre wieder (German carol)'], ['leise-rieselt', 'Leise rieselt der Schnee', 'Softly Falls the Snow'], ['o-tannenbaum', 'O Tannenbaum', 'O Christmas Tree'], ['jingle-bells', 'Jingle Bells', 'Jingle Bells'],
-      ['we-wish-you', 'We Wish You a Merry Christmas', 'We Wish You a Merry Christmas'], ['joy-to-the-world', 'Joy to the World', 'Joy to the World'], ['morgen-kommt', 'Morgen kommt der Weihnachtsmann', 'Twinkle melody (German carol)']];
+    var LIEDER = [['stille-nacht', 'Stille Nacht', 'Silent Night'],
+      ['o-du-froehliche', 'O du fröhliche', 'O du fröhliche (German carol)'],
+      ['alle-jahre-wieder', 'Alle Jahre wieder', 'Alle Jahre wieder (German carol)'],
+      ['leise-rieselt', 'Leise rieselt der Schnee', 'Softly Falls the Snow'],
+      ['o-tannenbaum', 'O Tannenbaum', 'O Christmas Tree'],
+      ['es-ist-ein-ros', 'Es ist ein Ros entsprungen', 'Lo, How a Rose E\'er Blooming'],
+      ['ihr-kinderlein', 'Ihr Kinderlein, kommet', 'Ihr Kinderlein, kommet (German carol)'],
+      ['kling-gloeckchen', 'Kling, Glöckchen', 'Kling, Glöckchen (German carol)'],
+      ['suesser-die-glocken', 'Süßer die Glocken nie klingen', 'Süßer die Glocken nie klingen (German carol)'],
+      ['am-weihnachtsbaume', 'Am Weihnachtsbaume die Lichter brennen', 'Am Weihnachtsbaume die Lichter brennen (German carol)'],
+      ['schneefloeckchen', 'Schneeflöckchen, Weißröckchen', 'Schneeflöckchen, Weißröckchen (German carol)'],
+      ['lasst-uns-froh', 'Lasst uns froh und munter sein', 'Lasst uns froh und munter sein (German carol)'],
+      ['morgen-kommt', 'Morgen kommt der Weihnachtsmann', 'Twinkle melody'],
+      ['macht-hoch-die-tuer', 'Macht hoch die Tür', 'Macht hoch die Tür (German carol)'],
+      ['zu-bethlehem', 'Zu Bethlehem geboren', 'Zu Bethlehem geboren (German carol)'],
+      ['was-soll-das', 'Was soll das bedeuten', 'Was soll das bedeuten (German carol)'],
+      ['jingle-bells', 'Jingle Bells', 'Jingle Bells'],
+      ['we-wish-you', 'We Wish You a Merry Christmas', 'We Wish You a Merry Christmas'],
+      ['joy-to-the-world', 'Joy to the World', 'Joy to the World']];
     var ton = document.createElement('audio'); ton.preload = 'none'; ton.loop = true; ton.setAttribute('data-xm', '1');
     var wahl = document.createElement('select'); wahl.className = 'xm-wahl';
     LIEDER.forEach(function (l) { var o = document.createElement('option'); o.value = l[0]; o.textContent = en ? l[2] : l[1]; wahl.appendChild(o); });
     var geladen = '';
     return {
       wahl: wahl, ton: ton,
-      an: function () { if (geladen !== wahl.value) { geladen = wahl.value; ton.src = 'weihnachtsmusik/' + geladen + '.m4a?v=2'; } var p = ton.play(); if (p && p.catch) p.catch(function () {}); },
+      an: function () { if (geladen !== wahl.value) { geladen = wahl.value; ton.src = 'weihnachtsmusik/' + geladen + '.m4a?v=3'; } var p = ton.play(); if (p && p.catch) p.catch(function () {}); },
       aus: function () { ton.pause(); },
       laeuft: function () { return !ton.paused; }
     };
