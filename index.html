@@ -108,6 +108,9 @@
 <!-- ==================== KOPF: Leitspruch, Farbwahl, Zitat ==================== -->
 <header class="hero-home hero-oben">
   <div class="hero-home-center">
+    <!-- Adventskalender: Feld bis 6. Januar 2027 -->
+    <a id="advent-feld" href="adventskalender.html" hidden style="display:inline-flex;align-items:center;gap:10px;margin:0 auto 18px;padding:10px 20px;border-radius:999px;border:1px solid #d8b454;background:linear-gradient(160deg,#2f6a48,#14301f);color:#fbf4e2;text-decoration:none;font-size:1.08rem;box-shadow:0 6px 18px rgba(0,0,0,.22)"><span aria-hidden="true" style="color:#f4d88a">✦</span><span id="advent-feld-text">Adventskalender</span><span aria-hidden="true" style="color:#f4d88a">→</span></a>
+    <script>(function(){var d=new Date(),f=document.getElementById('advent-feld'),t=document.getElementById('advent-feld-text');if(d>=new Date(2027,0,7))return;f.hidden=false;if(d<new Date(2026,11,1))t.textContent='Ab 1. Dezember: unser Adventskalender';else if(d<new Date(2026,11,25))t.textContent='Adventskalender · Heute: Türchen '+d.getDate();else t.textContent='Adventskalender zum Nachlesen';})();</script>
     <p class="hero-eyebrow">Verlagshaus Rathmer</p>
     <h1>Bücher, Apps und Kalender, die tiefer gehen.</h1>
     <p class="hero-sub">Enneagramm&nbsp;· Homöopathie&nbsp;· Persönliche Entwicklung</p>
