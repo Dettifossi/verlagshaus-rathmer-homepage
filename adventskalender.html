@@ -17,8 +17,11 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="apple-touch-icon" sizes="180x180" href="weihnachten-icon.png">
 <meta name="apple-mobile-web-app-title" content="Rathmer Advent">
+<link rel="manifest" href="advent.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="weihnachten-icon-192.png">
+<meta name="theme-color" content="#143021">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap">
-<link rel="stylesheet" href="advent.css?v=1">
+<link rel="stylesheet" href="advent.css?v=2">
 </head>
 <body>
 <canvas id="sterne" aria-hidden="true"></canvas>
@@ -34,6 +37,21 @@
 <main>
   <ol class="tueren" id="tueren"></ol>
 </main>
+<section class="handy" aria-labelledby="handy-titel">
+  <h2 id="handy-titel">✦ Ihr Kalender auf dem Handy ✦</h2>
+  <p>Legen Sie sich den Adventskalender auf den Startbildschirm. Dann begleitet er Sie wie eine kleine App durch die Adventszeit bis zum Weihnachtsfest.</p>
+  <details><summary>iPhone</summary><ol>
+    <li>Öffnen Sie diese Seite in <b>Safari</b>.</li>
+    <li>Tippen Sie auf das <b>Teilen-Zeichen</b> (Kästchen mit Pfeil nach oben). Manchmal finden Sie es hinter den drei Punkten.</li>
+    <li>Wählen Sie <b>„Zum Home-Bildschirm“</b>.</li>
+    <li>Tippen Sie auf <b>„Hinzufügen“</b>.</li></ol></details>
+  <details><summary>Android</summary><ol>
+    <li>Öffnen Sie diese Seite in <b>Chrome</b>.</li>
+    <li>Tippen Sie oben rechts auf die <b>drei Punkte</b>.</li>
+    <li>Wählen Sie <b>„Zum Startbildschirm hinzufügen“</b> oder <b>„App installieren“</b>.</li>
+    <li>Bestätigen Sie.</li></ol></details>
+  <p class="klein">Die Namen der Menüpunkte können je nach Gerät etwas abweichen. Haben Sie den Link in Facebook oder WhatsApp geöffnet, wählen Sie dort zuerst „Im Browser öffnen“.</p>
+</section>
 <footer><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a><br><small>Welche Türchen Sie geöffnet haben, speichert nur Ihr eigenes Gerät.</small></footer>
 <dialog id="karte" aria-labelledby="k-titel">
   <button type="button" class="zu" id="zu" aria-label="Schließen">×</button>

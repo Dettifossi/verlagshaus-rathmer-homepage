@@ -1,0 +1,22 @@
+{
+ "name": "Adventskalender – Verlagshaus Rathmer",
+ "short_name": "Advent",
+ "lang": "de",
+ "start_url": "./adventskalender.html",
+ "scope": "./",
+ "display": "minimal-ui",
+ "background_color": "#0d2117",
+ "theme_color": "#143021",
+ "icons": [
+  {
+   "src": "weihnachten-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "weihnachten-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
