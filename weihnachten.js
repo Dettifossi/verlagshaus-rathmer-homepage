@@ -25,9 +25,13 @@
     '.xm-gruss button{margin-top:16px;padding:8px 20px;border-radius:999px;border:1px solid #d8b454;background:transparent;color:#fbf4e2;font:inherit;cursor:pointer}' +
     '.xm-musik{position:fixed;left:calc(max(10px,env(safe-area-inset-left,0px)) + 52px);bottom:max(12px,env(safe-area-inset-bottom,0px));z-index:42;height:42px;padding:0 14px;border-radius:999px;border:1px solid #c9a227;background:#14301f;color:#fbf4e2;font:inherit;font-size:.9rem;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,.3)}.xm-musik[hidden]{display:none}.xm-musik[aria-pressed=true]{background:#f4d88a;color:#14301f}' +
     '.xm-wahl{position:fixed;left:calc(max(10px,env(safe-area-inset-left,0px)) + 164px);bottom:max(12px,env(safe-area-inset-bottom,0px));z-index:42;height:42px;width:min(240px,calc(100vw - 184px));padding:0 10px;border-radius:999px;border:1px solid #c9a227;background:#14301f;color:#fbf4e2;font:inherit;font-size:.9rem;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,.3)}.xm-wahl[hidden]{display:none}.xm-musik{min-width:104px}' +
+    '.xm-sing{position:fixed;right:max(10px,env(safe-area-inset-right,0px));bottom:calc(max(12px,env(safe-area-inset-bottom,0px)) + 50px);z-index:43;height:40px;padding:0 16px;border-radius:999px;border:1px solid #c9a227;background:#f4d88a;color:#14301f;font:inherit;font-size:.95rem;font-weight:700;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,.3)}.xm-sing[hidden]{display:none}' +
+    '.xm-feld{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(max(12px,env(safe-area-inset-bottom,0px)) + 98px);z-index:8000;width:min(94vw,520px);height:min(46vh,340px);box-sizing:border-box;overflow-y:auto;padding:14px 18px 60px;text-align:center;border:2px solid #d8b454;border-radius:18px;background:rgba(14,36,25,.97);color:#fbf4e2;box-shadow:0 16px 40px rgba(0,0,0,.45);font-family:"EB Garamond",Georgia,serif}.xm-feld[hidden]{display:none}' +
+    '.xm-feld h3{margin:14px 0 6px;font:600 .78rem/1.4 inherit;letter-spacing:.22em;text-transform:uppercase;color:#d8b454}.xm-feld p{margin:0;padding:5px 8px;font-size:1.4rem;line-height:1.35;border-radius:10px;opacity:.75;transition:background .3s,color .3s,opacity .3s}.xm-feld p.vorbei{opacity:.4}.xm-feld p.jetzt{opacity:1;background:#f4d88a;color:#14301f;font-weight:600}' +
+    '.xm-feld-zu{position:sticky;top:0;float:right;margin:-6px -8px 0 0;width:36px;height:36px;border-radius:50%;border:1px solid #d8b454;background:#14301f;color:#fbf4e2;font-size:1.4rem;line-height:1;cursor:pointer}' +
     '@media (max-width:700px){.xm-zweig{width:38vw;opacity:.88;top:66px}.xm-baum{bottom:60px;width:54px;opacity:.95}}' +
     '@media (prefers-reduced-motion:reduce){.xm-schnee{display:none!important}.xm-licht{animation:none}.xm-gruss{transition:none}}' +
-    '@media print{.xm-d,.xm-knopf,.xm-musik,.xm-wahl,.xm-gruss{display:none!important}}';
+    '@media print{.xm-d,.xm-knopf,.xm-musik,.xm-wahl,.xm-sing,.xm-feld,.xm-gruss{display:none!important}}';
   document.head.appendChild(css);
 
   function kugel(x, y, f) { return '<path d="M' + x + ' ' + (y - 14) + 'v7" stroke="#c9a227" stroke-width="1.5"/><circle cx="' + x + '" cy="' + y + '" r="8" fill="' + f + '"/><circle cx="' + (x - 2.5) + '" cy="' + (y - 2.5) + '" r="2.2" fill="#fff" opacity=".6"/>'; }
@@ -101,12 +105,48 @@
     function los() { [].forEach.call(document.querySelectorAll('audio'), function (x) { x.pause(); }); uhrwerk.an(); }
     document.body.appendChild(mk); document.body.appendChild(wahl); musikText();
     mk.onclick = function () { if (uhrwerk.laeuft()) uhrwerk.aus(); else los(); };
-    wahl.onchange = los;
+    wahl.onchange = function () { los(); feldNeu(); };
+
+    /* MITSINGEN: Textfeld zum Aufklappen, die laufende Zeile leuchtet */
+    var texte = null, sk = document.createElement('button'), feld = document.createElement('div'), offen = false, zeilen = [], aktiv = -1, takt = 0;
+    sk.type = 'button'; sk.className = 'xm-sing'; sk.hidden = true; sk.textContent = '🎤 ' + (en ? 'Sing along' : 'Mitsingen'); sk.setAttribute('aria-expanded', 'false');
+    feld.className = 'xm-feld'; feld.hidden = true; feld.setAttribute('role', 'region'); feld.setAttribute('aria-label', en ? 'Lyrics' : 'Liedtext');
+    document.body.appendChild(sk); document.body.appendChild(feld);
+    function knopfZeigen() { sk.hidden = !texte || !texte[wahl.value] || !document.documentElement.classList.contains('xm'); if (sk.hidden) zu(); }
+    function zu() { offen = false; feld.hidden = true; sk.setAttribute('aria-expanded', 'false'); clearInterval(takt); }
+    function mitlauf() {
+      var t = uhrwerk.ton.currentTime, neu = -1;
+      for (var i = 0; i < zeilen.length; i++) if (t >= zeilen[i][0] - .12) neu = i;
+      if (neu === aktiv) return;
+      aktiv = neu;
+      var p = feld.querySelectorAll('p');
+      for (var j = 0; j < p.length; j++) p[j].className = j === neu ? 'jetzt' : (j < neu ? 'vorbei' : '');
+      var ziel = neu < 0 ? p[0] : p[neu];
+      if (ziel) feld.scrollTo({ top: ziel.offsetTop - feld.clientHeight / 2 + ziel.offsetHeight / 2, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    }
+    function feldNeu() {
+      knopfZeigen(); if (!offen) return;
+      zeilen = texte[wahl.value]; aktiv = -2; feld.textContent = '';
+      var x = document.createElement('button'); x.type = 'button'; x.className = 'xm-feld-zu'; x.textContent = '×'; x.setAttribute('aria-label', en ? 'Close lyrics' : 'Liedtext schließen'); x.onclick = zu; feld.appendChild(x);
+      var runde = 0;
+      zeilen.forEach(function (z) {
+        if (z[2] !== runde) { runde = z[2]; var h = document.createElement('h3'); h.textContent = (en ? 'Verse ' : 'Strophe ') + runde; feld.appendChild(h); }
+        var p = document.createElement('p'); p.textContent = z[1]; feld.appendChild(p);
+      });
+      mitlauf();
+    }
+    sk.onclick = function () {
+      if (offen) { zu(); return; }
+      offen = true; feld.hidden = false; sk.setAttribute('aria-expanded', 'true'); feldNeu();
+      clearInterval(takt); takt = setInterval(mitlauf, 150);
+      if (!uhrwerk.laeuft()) { uhrwerk.ton.currentTime = 0; los(); }
+    };
+    fetch('weihnachtsmusik/mitsingen.json?v=1').then(function (r) { return r.ok ? r.json() : null; }).then(function (j) { texte = j; knopfZeigen(); }).catch(function () {});
     uhrwerk.ton.addEventListener('play', musikText); uhrwerk.ton.addEventListener('pause', musikText);
     // startet ein anderes Tonstück auf der Seite, schweigt die Spieluhr
     document.addEventListener('play', function (e) { if (e.target !== uhrwerk.ton) uhrwerk.aus(); }, true);
     addEventListener('pagehide', function () { uhrwerk.aus(); });
-    function setze(an) { mk.hidden = !an; wahl.hidden = !an; if (!an) uhrwerk.aus(); document.documentElement.classList.toggle('xm', an); k.setAttribute('aria-pressed', String(an)); k.setAttribute('aria-label', an ? T.aus : T.an); k.title = an ? T.aus : T.an; schnee(an); }
+    function setze(an) { mk.hidden = !an; wahl.hidden = !an; if (!an) { uhrwerk.aus(); sk.hidden = true; zu(); } document.documentElement.classList.toggle('xm', an); k.setAttribute('aria-pressed', String(an)); k.setAttribute('aria-label', an ? T.aus : T.an); k.title = an ? T.aus : T.an; schnee(an); if (an) knopfZeigen(); }
     var an = lies('vr-weihnacht') !== 'aus';
     setze(an);
     k.onclick = function () { an = !an; schreib('vr-weihnacht', an ? 'an' : 'aus'); setze(an); };
