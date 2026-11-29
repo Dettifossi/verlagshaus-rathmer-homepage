@@ -29,6 +29,9 @@
     '.xm-feld{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(max(12px,env(safe-area-inset-bottom,0px)) + 98px);z-index:8000;width:min(94vw,520px);height:min(46vh,340px);box-sizing:border-box;overflow-y:auto;padding:14px 18px 60px;text-align:center;border:2px solid #d8b454;border-radius:18px;background:rgba(14,36,25,.97);color:#fbf4e2;box-shadow:0 16px 40px rgba(0,0,0,.45);font-family:"EB Garamond",Georgia,serif}.xm-feld[hidden]{display:none}' +
     '.xm-feld h3{margin:14px 0 6px;font:600 .78rem/1.4 inherit;letter-spacing:.22em;text-transform:uppercase;color:#d8b454}.xm-feld p{margin:0;padding:5px 8px;font-size:1.4rem;line-height:1.35;border-radius:10px;opacity:.75;transition:background .3s,color .3s,opacity .3s}.xm-feld p.vorbei{opacity:.4}.xm-feld p.jetzt{opacity:1;background:#f4d88a;color:#14301f;font-weight:600}' +
     '.xm-feld-zu{position:sticky;top:0;float:right;margin:-6px -8px 0 0;width:36px;height:36px;border-radius:50%;border:1px solid #d8b454;background:#14301f;color:#fbf4e2;font-size:1.4rem;line-height:1;cursor:pointer}' +
+    '.xm-wahl{-webkit-appearance:none;-moz-appearance:none;appearance:none;border:2px solid #e6c566;padding:0 34px 0 14px;font-size:1rem;text-overflow:ellipsis;background:url("data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'18\' height=\'18\' viewBox=\'0 0 18 18\'%3E%3Cpath d=\'M9 1l2 5 5 .4-4 3.4 1.3 5.2L9 12.2 4.700 15l1.300-5.2-4-3.4 5-.4z\' fill=\'%23f4d88a\'/%3E%3C/svg%3E") no-repeat right 11px center,linear-gradient(160deg,#a8303a,#5c1016);animation:xmglanz 3.2s ease-in-out infinite}' +
+    '.xm-wahl option{background:#5c1016;color:#fff6dc}@keyframes xmglanz{0%,100%{box-shadow:0 4px 12px rgba(0,0,0,.3),0 0 0 0 rgba(244,216,138,0)}50%{box-shadow:0 4px 12px rgba(0,0,0,.3),0 0 14px 3px rgba(244,216,138,.55)}}' +
+    '@media (prefers-reduced-motion:reduce){.xm-wahl{animation:none}}' +
     '@media (max-width:700px){.xm-zweig{width:38vw;opacity:.88;top:66px}.xm-baum{bottom:60px;width:54px;opacity:.95}}' +
     '@media (prefers-reduced-motion:reduce){.xm-schnee{display:none!important}.xm-licht{animation:none}.xm-gruss{transition:none}}' +
     '@media print{.xm-d,.xm-knopf,.xm-musik,.xm-wahl,.xm-sing,.xm-feld,.xm-gruss{display:none!important}}';
@@ -72,9 +75,12 @@
       ['jingle-bells', 'Jingle Bells', 'Jingle Bells'],
       ['we-wish-you', 'We Wish You a Merry Christmas', 'We Wish You a Merry Christmas'],
       ['joy-to-the-world', 'Joy to the World', 'Joy to the World']];
+    var ZEICHEN = { 'stille-nacht': '🌙', 'o-du-froehliche': '✨', 'alle-jahre-wieder': '🎅', 'leise-rieselt': '❄️', 'o-tannenbaum': '🎄', 'es-ist-ein-ros': '🌹', 'ihr-kinderlein': '🐑', 'kling-gloeckchen': '🛎️',
+      'suesser-die-glocken': '🔔', 'am-weihnachtsbaume': '🕯️', 'schneefloeckchen': '⛄', 'lasst-uns-froh': '🍪', 'morgen-kommt': '🎁', 'macht-hoch-die-tuer': '👑', 'zu-bethlehem': '🌟', 'was-soll-das': '⭐',
+      'jingle-bells': '🛷', 'we-wish-you': '🧦', 'joy-to-the-world': '👼' };
     var ton = document.createElement('audio'); ton.preload = 'none'; ton.loop = true; ton.setAttribute('data-xm', '1');
     var wahl = document.createElement('select'); wahl.className = 'xm-wahl';
-    LIEDER.forEach(function (l) { var o = document.createElement('option'); o.value = l[0]; o.textContent = en ? l[2] : l[1]; wahl.appendChild(o); });
+    LIEDER.forEach(function (l) { var o = document.createElement('option'); o.value = l[0]; o.textContent = (ZEICHEN[l[0]] || '✨') + '  ' + (en ? l[2] : l[1]); wahl.appendChild(o); });
     var geladen = '';
     return {
       wahl: wahl, ton: ton,
