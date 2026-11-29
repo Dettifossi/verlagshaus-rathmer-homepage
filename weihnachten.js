@@ -159,7 +159,7 @@
       clearInterval(takt); takt = setInterval(mitlauf, 150);
       if (!uhrwerk.laeuft()) { uhrwerk.ton.currentTime = 0; los(); }
     };
-    fetch('weihnachtsmusik/mitsingen.json?v=1').then(function (r) { return r.ok ? r.json() : null; }).then(function (j) { texte = j; knopfZeigen(); }).catch(function () {});
+    fetch('weihnachtsmusik/mitsingen.json?v=2').then(function (r) { return r.ok ? r.json() : null; }).then(function (j) { texte = j; knopfZeigen(); }).catch(function () {});
     uhrwerk.ton.addEventListener('play', musikText); uhrwerk.ton.addEventListener('pause', musikText);
     // startet ein anderes Tonstück auf der Seite, schweigt die Spieluhr
     document.addEventListener('play', function (e) { if (e.target !== uhrwerk.ton) uhrwerk.aus(); }, true);
