@@ -45,4 +45,27 @@
   var ruhig = matchMedia('(prefers-reduced-motion: reduce)').matches;
   mass(); addEventListener('resize', function () { mass(); if (ruhig) male(0); });
   if (ruhig) male(0); else (function lauf(t) { male(t || 0); requestAnimationFrame(lauf); })();
+
+  /* NEUE FASSUNG: Die Seite vergleicht sich mit dem Stand auf dem Server und lädt sich neu, wenn sich etwas geändert hat.
+     Während Musik läuft oder ein Türchen offen ist, wartet sie. */
+  var stand = null, geaendert = false, zuletztGeprueft = 0;
+  function holen() { return fetch(location.pathname + '?stand=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.text() : null; }).catch(function () { return null; }); }
+  function stoert() { return !!document.querySelector('dialog[open]') || !!document.querySelector('.xm-musik[aria-pressed="true"]'); }
+  function pruefen() {
+    if (document.visibilityState !== 'visible') return;
+    if (geaendert) { if (!stoert()) location.reload(); return; }
+    if (Date.now() - zuletztGeprueft < 60000) return;
+    zuletztGeprueft = Date.now();
+    holen().then(function (t) {
+      // nur vollständige Kalenderseiten vergleichen, die Statistik-Zeile des Servers zählt nicht mit
+      if (!t || t.indexOf('id="tueren"') < 0) return;
+      t = t.replace(/<script[^>]*cloudflareinsights[^>]*><\/script>/g, '');
+      if (stand === null) { stand = t; return; }
+      if (t !== stand) { geaendert = true; if (!stoert()) location.reload(); }
+    });
+  }
+  pruefen();
+  document.addEventListener('visibilitychange', pruefen);
+  addEventListener('pageshow', pruefen);
+  setInterval(pruefen, 5 * 60 * 1000);
 })();

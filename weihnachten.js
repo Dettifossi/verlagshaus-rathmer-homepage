@@ -81,12 +81,12 @@
       ['still-still-still', 'Still, still, still', 'Still, Still, Still'],
       ['engel-auf-den-feldern', 'Engel auf den Feldern singen', 'Angels We Have Heard on High'],
       ['hoert-der-engel', 'Hark! The Herald Angels Sing', 'Hark! The Herald Angels Sing'],
-      ['away-in-a-manger', 'Away in a Manger', 'Away in a Manger'],
+      ['maria-dornwald', 'Maria durch ein Dornwald ging', 'Maria Walks Amid the Thorn'],
       ['ding-dong', 'Ding Dong Merrily on High', 'Ding Dong Merrily on High']];
     var ZEICHEN = { 'stille-nacht': '🌙', 'o-du-froehliche': '✨', 'alle-jahre-wieder': '🎅', 'leise-rieselt': '❄️', 'o-tannenbaum': '🎄', 'es-ist-ein-ros': '🌹', 'ihr-kinderlein': '🐑', 'kling-gloeckchen': '🛎️',
       'suesser-die-glocken': '🔔', 'am-weihnachtsbaume': '🕯️', 'schneefloeckchen': '⛄', 'lasst-uns-froh': '🍪', 'morgen-kommt': '🎁', 'macht-hoch-die-tuer': '👑', 'zu-bethlehem': '🌟', 'was-soll-das': '⭐',
       'jingle-bells': '🛷', 'we-wish-you': '🧦', 'joy-to-the-world': '👼',
-      'herbei-o-glaeubigen': '🙏', 'tochter-zion': '🎺', 'kommet-ihr-hirten': '🐏', 'still-still-still': '🌌', 'engel-auf-den-feldern': '🎶', 'hoert-der-engel': '🕊️', 'away-in-a-manger': '🌾', 'ding-dong': '🎊' };
+      'herbei-o-glaeubigen': '🙏', 'tochter-zion': '🎺', 'kommet-ihr-hirten': '🐏', 'still-still-still': '🌌', 'engel-auf-den-feldern': '🎶', 'hoert-der-engel': '🕊️', 'maria-dornwald': '🌿', 'ding-dong': '🎊' };
     var ton = document.createElement('audio'); ton.preload = 'none'; ton.loop = true; ton.setAttribute('data-xm', '1');
     var wahl = document.createElement('select'); wahl.className = 'xm-wahl';
     var gruppe = document.createElement('optgroup'); gruppe.label = en ? '27 carols for 27 types: pick yours' : '27 Lieder für 27 Typen: Suchen Sie sich Ihres aus'; wahl.appendChild(gruppe);
