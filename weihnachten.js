@@ -5,8 +5,8 @@
   var jetzt = new Date();
   if (jetzt < VON || jetzt >= BIS) return;
   var en = (document.documentElement.lang || 'de').slice(0, 2) === 'en';
-  var T = en ? { h: 'A peaceful Advent season!', p: 'Here you will find gifts for your loved ones and for yourself.', zu: 'Close', aus: 'Turn decoration off', an: 'Turn decoration on', musik: 'Christmas music', stopp: 'Stop music' }
-             : { h: 'Eine schöne Adventszeit!', p: 'Hier finden Sie Geschenke für Ihre Lieben und für sich selbst.', zu: 'Schließen', aus: 'Schmuck ausschalten', an: 'Schmuck einschalten', musik: 'Weihnachtsmusik', stopp: 'Musik stoppen' };
+  var T = en ? { h: 'A peaceful Advent season!', p: 'Here you will find gifts for your loved ones and for yourself.', zu: 'Close', aus: 'Turn decoration off', an: 'Turn decoration on', musik: 'Music', stopp: 'Stop', lied: 'Choose a Christmas song' }
+             : { h: 'Eine schöne Adventszeit!', p: 'Hier finden Sie Geschenke für Ihre Lieben und für sich selbst.', zu: 'Schließen', aus: 'Schmuck ausschalten', an: 'Schmuck einschalten', musik: 'Musik', stopp: 'Stopp', lied: 'Weihnachtslied wählen' };
   function lies(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
   function schreib(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
 
@@ -24,9 +24,10 @@
     '.xm-gruss.da{opacity:1}.xm-gruss b{display:block;font-size:1.55rem;line-height:1.25;color:#f4d88a;margin:4px 0 8px}.xm-gruss p{margin:0;font-size:1.08rem;line-height:1.45;color:#fbf4e2}' +
     '.xm-gruss button{margin-top:16px;padding:8px 20px;border-radius:999px;border:1px solid #d8b454;background:transparent;color:#fbf4e2;font:inherit;cursor:pointer}' +
     '.xm-musik{position:fixed;left:calc(max(10px,env(safe-area-inset-left,0px)) + 52px);bottom:max(12px,env(safe-area-inset-bottom,0px));z-index:42;height:42px;padding:0 14px;border-radius:999px;border:1px solid #c9a227;background:#14301f;color:#fbf4e2;font:inherit;font-size:.9rem;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,.3)}.xm-musik[hidden]{display:none}.xm-musik[aria-pressed=true]{background:#f4d88a;color:#14301f}' +
+    '.xm-wahl{position:fixed;left:calc(max(10px,env(safe-area-inset-left,0px)) + 164px);bottom:max(12px,env(safe-area-inset-bottom,0px));z-index:42;height:42px;width:min(240px,calc(100vw - 184px));padding:0 10px;border-radius:999px;border:1px solid #c9a227;background:#14301f;color:#fbf4e2;font:inherit;font-size:.9rem;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,.3)}.xm-wahl[hidden]{display:none}.xm-musik{min-width:104px}' +
     '@media (max-width:700px){.xm-zweig{width:38vw;opacity:.88;top:66px}.xm-baum{bottom:60px;width:54px;opacity:.95}}' +
     '@media (prefers-reduced-motion:reduce){.xm-schnee{display:none!important}.xm-licht{animation:none}.xm-gruss{transition:none}}' +
-    '@media print{.xm-d,.xm-knopf,.xm-musik,.xm-gruss{display:none!important}}';
+    '@media print{.xm-d,.xm-knopf,.xm-musik,.xm-wahl,.xm-gruss{display:none!important}}';
   document.head.appendChild(css);
 
   function kugel(x, y, f) { return '<path d="M' + x + ' ' + (y - 14) + 'v7" stroke="#c9a227" stroke-width="1.5"/><circle cx="' + x + '" cy="' + y + '" r="8" fill="' + f + '"/><circle cx="' + (x - 2.5) + '" cy="' + (y - 2.5) + '" r="2.2" fill="#fff" opacity=".6"/>'; }
@@ -46,29 +47,19 @@
 
   function teil(klasse, html) { var d = document.createElement('div'); d.className = 'xm-d ' + klasse; d.setAttribute('aria-hidden', 'true'); d.innerHTML = html; var s = d.firstChild; if (s) { s.style.width = '100%'; s.style.height = 'auto'; s.style.display = 'block'; } document.body.appendChild(d); return d; }
 
-  /* SPIELUHR: „Stille Nacht“ (Franz X. Gruber, 1818), im Browser erzeugt, keine Aufnahme. Startet nur auf Knopfdruck. */
+  /* SPIELUHR: gemeinfreie Weihnachtslieder, eigene Spieluhr-Aufnahmen. Lädt und spielt nur auf Knopfdruck. */
   function spieluhr() {
-    var AC = window.AudioContext || window.webkitAudioContext; if (!AC) return null;
-    var NOTEN = [[0,60,9],[0,79,30],[1,64,9],[1.5,81,30],[2,67,9],[2,79,30],[3,60,9],[3,76,30],[4,64,9],[5,67,9],[6,60,9],[6,79,30],[7,64,9],[7.5,81,30],[8,67,9],[8,79,30],[9,60,9],[9,76,30],[10,64,9],[11,67,9],[12,67,9],[12,86,30],[13,71,9],[14,74,9],[14,86,30],[15,67,9],[15,83,30],[16,71,9],[17,74,9],[18,60,9],[18,84,30],[19,64,9],[20,67,9],[20,84,30],[21,60,9],[21,79,30],[22,64,9],[23,67,9],[24,65,9],[24,81,30],[25,69,9],[26,72,9],[26,81,30],[27,65,9],[27,84,30],[28,69,9],[28.5,83,30],[29,72,9],[29,81,30],[30,60,9],[30,79,30],[31,64,9],[31.5,81,30],[32,67,9],[32,79,30],[33,60,9],[33,76,30],[34,64,9],[35,67,9],[36,65,9],[36,81,30],[37,69,9],[38,72,9],[38,81,30],[39,65,9],[39,84,30],[40,69,9],[40.5,83,30],[41,72,9],[41,81,30],[42,60,9],[42,79,30],[43,64,9],[43.5,81,30],[44,67,9],[44,79,30],[45,60,9],[45,76,30],[46,64,9],[47,67,9],[48,67,9],[48,86,30],[49,71,9],[50,74,9],[50,86,30],[51,67,9],[51,89,30],[52,71,9],[52.5,86,30],[53,74,9],[53,83,30],[54,60,9],[54,84,30],[55,64,9],[56,67,9],[57,60,9],[57,88,30],[58,64,9],[59,67,9],[60,60,9],[60,84,30],[61,64,9],[61,79,30],[62,67,9],[62,76,30],[63,67,9],[63,79,30],[64,71,9],[64.5,77,30],[65,74,9],[65,74,30],[66,60,9],[66,72,30],[67,64,9],[68,67,9],[69,60,9],[70,64,9],[71,67,9]], SCHLAG = .56, LAENGE = 72, ctx = null, aus = null, uhr = 0, laeuft = false;
-    function ton(zeit, midi, laut) {
-      var f = 440 * Math.pow(2, (midi - 69) / 12);
-      [[1, 1, 1.8], [3, .22, .5], [5.4, .07, .22]].forEach(function (p) {
-        if (f * p[0] > 12000) return;
-        var o = ctx.createOscillator(), g = ctx.createGain(); o.type = 'sine'; o.frequency.value = f * p[0];
-        g.gain.setValueAtTime(0.0001, zeit); g.gain.linearRampToValueAtTime(laut * p[1] * .55, zeit + .004); g.gain.exponentialRampToValueAtTime(0.0001, zeit + p[2]);
-        o.connect(g); g.connect(aus); o.start(zeit); o.stop(zeit + p[2] + .05);
-      });
-    }
-    function runde() { if (!laeuft) return; var a = ctx.currentTime + .15; NOTEN.forEach(function (n) { ton(a + n[0] * SCHLAG, n[1], n[2] / 100); }); uhr = setTimeout(runde, (LAENGE * SCHLAG + 4) * 1000); }
+    var LIEDER = [['stille-nacht', 'Stille Nacht', 'Silent Night'], ['o-tannenbaum', 'O Tannenbaum', 'O Christmas Tree'], ['jingle-bells', 'Jingle Bells', 'Jingle Bells'],
+      ['we-wish-you', 'We Wish You a Merry Christmas', 'We Wish You a Merry Christmas'], ['joy-to-the-world', 'Joy to the World', 'Joy to the World'], ['morgen-kommt', 'Morgen kommt der Weihnachtsmann', 'Twinkle melody (German carol)']];
+    var ton = document.createElement('audio'); ton.preload = 'none'; ton.loop = true; ton.setAttribute('data-xm', '1');
+    var wahl = document.createElement('select'); wahl.className = 'xm-wahl';
+    LIEDER.forEach(function (l) { var o = document.createElement('option'); o.value = l[0]; o.textContent = en ? l[2] : l[1]; wahl.appendChild(o); });
+    var geladen = '';
     return {
-      an: function () {
-        ctx = new AC(); aus = ctx.createGain(); aus.gain.value = .8;
-        var d = ctx.createDelay(); d.delayTime.value = .23; var r = ctx.createGain(); r.gain.value = .22;
-        aus.connect(ctx.destination); aus.connect(d); d.connect(r); r.connect(d); r.connect(ctx.destination);
-        laeuft = true; if (ctx.resume) ctx.resume(); runde();
-      },
-      aus: function () { laeuft = false; clearTimeout(uhr); if (ctx) { ctx.close(); ctx = null; } },
-      laeuft: function () { return laeuft; }
+      wahl: wahl, ton: ton,
+      an: function () { if (geladen !== wahl.value) { geladen = wahl.value; ton.src = 'weihnachtsmusik/' + geladen + '.m4a?v=1'; } var p = ton.play(); if (p && p.catch) p.catch(function () {}); },
+      aus: function () { ton.pause(); },
+      laeuft: function () { return !ton.paused; }
     };
   }
 
@@ -88,12 +79,17 @@
 
     var k = document.createElement('button'); k.type = 'button'; k.className = 'xm-knopf'; k.textContent = '🎄'; document.body.appendChild(k);
     var uhrwerk = spieluhr(), mk = document.createElement('button'); mk.type = 'button'; mk.className = 'xm-musik';
-    function musikText() { var l = uhrwerk && uhrwerk.laeuft(); mk.textContent = l ? '⏹ ' + T.stopp : '🎵 ' + T.musik; mk.setAttribute('aria-pressed', String(!!l)); }
-    if (uhrwerk) { document.body.appendChild(mk); musikText();
-      mk.onclick = function () { if (uhrwerk.laeuft()) uhrwerk.aus(); else { [].forEach.call(document.querySelectorAll('audio'), function (a) { a.pause(); }); uhrwerk.an(); } musikText(); };
-      addEventListener('pagehide', function () { uhrwerk.aus(); musikText(); });
-    }
-    function setze(an) { mk.hidden = !an; if (!an && uhrwerk && uhrwerk.laeuft()) { uhrwerk.aus(); musikText(); } document.documentElement.classList.toggle('xm', an); k.setAttribute('aria-pressed', String(an)); k.setAttribute('aria-label', an ? T.aus : T.an); k.title = an ? T.aus : T.an; schnee(an); }
+    var wahl = uhrwerk.wahl; wahl.setAttribute('aria-label', T.lied);
+    function musikText() { var l = uhrwerk.laeuft(); mk.textContent = l ? '⏹ ' + T.stopp : '🎵 ' + T.musik; mk.setAttribute('aria-pressed', String(l)); }
+    function los() { [].forEach.call(document.querySelectorAll('audio'), function (x) { x.pause(); }); uhrwerk.an(); }
+    document.body.appendChild(mk); document.body.appendChild(wahl); musikText();
+    mk.onclick = function () { if (uhrwerk.laeuft()) uhrwerk.aus(); else los(); };
+    wahl.onchange = los;
+    uhrwerk.ton.addEventListener('play', musikText); uhrwerk.ton.addEventListener('pause', musikText);
+    // startet ein anderes Tonstück auf der Seite, schweigt die Spieluhr
+    document.addEventListener('play', function (e) { if (e.target !== uhrwerk.ton) uhrwerk.aus(); }, true);
+    addEventListener('pagehide', function () { uhrwerk.aus(); });
+    function setze(an) { mk.hidden = !an; wahl.hidden = !an; if (!an) uhrwerk.aus(); document.documentElement.classList.toggle('xm', an); k.setAttribute('aria-pressed', String(an)); k.setAttribute('aria-label', an ? T.aus : T.an); k.title = an ? T.aus : T.an; schnee(an); }
     var an = lies('vr-weihnacht') !== 'aus';
     setze(an);
     k.onclick = function () { an = !an; schreib('vr-weihnacht', an ? 'an' : 'aus'); setze(an); };
