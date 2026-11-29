@@ -74,7 +74,7 @@
     var geladen = '';
     return {
       wahl: wahl, ton: ton,
-      an: function () { if (geladen !== wahl.value) { geladen = wahl.value; ton.src = 'weihnachtsmusik/' + geladen + '.m4a?v=3'; } var p = ton.play(); if (p && p.catch) p.catch(function () {}); },
+      an: function () { if (geladen !== wahl.value) { geladen = wahl.value; ton.src = 'weihnachtsmusik/' + geladen + '.m4a?v=4'; } var p = ton.play(); if (p && p.catch) p.catch(function () {}); },
       aus: function () { ton.pause(); },
       laeuft: function () { return !ton.paused; }
     };
