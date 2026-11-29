@@ -988,6 +988,19 @@
    "schild_fr": "Longue-vue",
    "href": "typenblick-app.html",
    "href_en": "type-spotter-app.html"
+  },
+  "balken": {
+   "name": "Der Balken im Auge",
+   "name_en": "The Beam in Your Eye",
+   "rolle": "Die erste Spur",
+   "rolle_en": "The first clue",
+   "icon": "images/icons/balken-app.png",
+   "schild": "Lotse",
+   "schild_en": "Pilot",
+   "kurz": "Ein Einstieg ins Enneagramm: deine erste Spur zum Enneagrammtyp.",
+   "kurz_en": "A way into the Enneagram: your first clue to your type.",
+   "href": "balken-im-auge-app.html",
+   "bald": true
   }
  },
  "kategorien": {
@@ -1414,6 +1427,7 @@
   "klangkompass",
   "weltreise",
   "typenblick",
+  "balken",
   "code",
   "subtypen",
   "zoo",
@@ -1484,7 +1498,8 @@
     "portraits",
     "klangkompass",
     "weltreise",
-    "typenblick"
+    "typenblick",
+    "balken"
    ]
   },
   {
