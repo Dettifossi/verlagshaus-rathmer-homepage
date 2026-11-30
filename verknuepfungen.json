@@ -230,9 +230,9 @@
    "name": "Naturheilpraxis Detlef Rathmer",
    "name_en": null,
    "rolle": "Behandlung und Termin",
-   "rolle_en": null,
+   "rolle_en": "App from the publisher",
    "text": "Klassische Homöopathie, Enneagramm und psychologische Beratung in Billerbeck.",
-   "text_en": null,
+   "text_en": "",
    "href": "https://www.psychologische-homoeopathie.de/",
    "href_en": null,
    "extern": true
@@ -319,7 +319,11 @@
    "kurz_uk": "Батьки, діти, друзі, колеги, пари",
    "schild_uk": "Флот",
    "kurz_zh": "父母、孩子、朋友、同事、伴侣",
-   "schild_zh": "舰队"
+   "schild_zh": "舰队",
+   "rolle": "App aus dem Verlag",
+   "rolle_en": "App from the publisher",
+   "text": "Eltern, Kinder, Freunde, Kollegen, Paare. In acht Sprachen.",
+   "text_en": "Parents, children, friends, colleagues, couples. In eight languages."
   },
   "sexualitaet": {
    "name": "Die Sprache unserer Sexualität",
@@ -358,7 +362,11 @@
    "kurz_uk": "Близькість і пристрасть у дзеркалі еннеаграми",
    "schild_uk": "Каюта на двох",
    "kurz_zh": "在九型人格的镜子中看亲密与激情",
-   "schild_zh": "双人舱"
+   "schild_zh": "双人舱",
+   "rolle": "App aus dem Verlag",
+   "rolle_en": "App from the publisher",
+   "text": "Nähe und Leidenschaft im Spiegel des Enneagramms. In acht Sprachen.",
+   "text_en": "Closeness and passion in the mirror of the Enneagram. In eight languages."
   },
   "subtypen": {
    "name": "Die verborgene Dynamik der 27 Subtypen",
@@ -440,7 +448,11 @@
    "kurz_uk": "Кілька шляхів до визначення власного типу",
    "schild_uk": "Сейф",
    "kurz_zh": "多种方式找到自己的类型",
-   "schild_zh": "保险箱"
+   "schild_zh": "保险箱",
+   "rolle": "App aus dem Verlag",
+   "rolle_en": "App from the publisher",
+   "text": "Auf mehreren Wegen den eigenen Typ bestimmen. In acht Sprachen.",
+   "text_en": "Several ways to find your own type. In eight languages."
   },
   "burnout": {
    "name": "Burnout – Wenn die Stille brennt",
@@ -479,7 +491,11 @@
    "kurz_uk": "Зрозуміти вигорання, тип за типом",
    "schild_uk": "Рятувальне коло",
    "kurz_zh": "理解职业倦怠，逐型解读",
-   "schild_zh": "救生圈"
+   "schild_zh": "救生圈",
+   "rolle": "App aus dem Verlag",
+   "rolle_en": "App from the publisher",
+   "text": "Burnout verstehen, Typ für Typ",
+   "text_en": "Understanding burnout, type by type"
   },
   "hoerapp": {
    "name": "In der Tiefe der Zeit – App-Hörbuch",
@@ -519,7 +535,11 @@
    "kurz_sw": "Hadithi 27 za kusikiliza na kusoma pamoja, kwa sauti ya mwandishi.",
    "schild_sw": "Daftari la safari",
    "kurz_ha": "Labarai 27 don saurare da karantawa tare, da muryar marubucin.",
-   "schild_ha": "Littafin tafiya"
+   "schild_ha": "Littafin tafiya",
+   "rolle": "App aus dem Verlag",
+   "rolle_en": "App from the publisher",
+   "text": "27 Geschichten zum Hören und Mitlesen, mit der Stimme des Autors.",
+   "text_en": "27 stories to listen to and read along, in the author's voice."
   },
   "aromatherapie": {
    "name": "Enneagramm-Aromatherapie",
@@ -558,7 +578,11 @@
    "kurz_uk": "Аромати за вченням еннеаграми. Тип 4 безкоштовно, повна версія 9,99 €.",
    "schild_uk": "Провіант",
    "kurz_zh": "依九型人格教义的香气。类型4免费，完整版9.99 €。",
-   "schild_zh": "补给"
+   "schild_zh": "补给",
+   "rolle": "App aus dem Verlag",
+   "rolle_en": "App from the publisher",
+   "text": "Düfte nach der Enneagramm-Lehre. Typ 4 gratis, Vollversion 9,99 €. In acht Sprachen.",
+   "text_en": "Scents according to the Enneagram. Type 4 free, full version 9.99 €. In eight languages."
   },
   "heilung": {
    "name": "Heilung verstehen",
@@ -597,7 +621,11 @@
    "kurz_uk": "Шляхи зцілення, тип за типом",
    "schild_uk": "Корабельний лікар",
    "kurz_zh": "疗愈之路，逐型解读",
-   "schild_zh": "船医"
+   "schild_zh": "船医",
+   "rolle": "App aus dem Verlag",
+   "rolle_en": "App from the publisher",
+   "text": "Wege zur Heilung, Typ für Typ",
+   "text_en": "Paths to healing, type by type"
   },
   "biochemie": {
    "name": "Enneagramm-Biochemie",
@@ -636,7 +664,11 @@
    "kurz_uk": "Біохімія за д-ром В. Г. Шюсслером у дзеркалі еннеаграми. Пробна версія безкоштовно.",
    "schild_uk": "Морська сіль",
    "kurz_zh": "舒斯勒博士（W. H. Schüssler）的生物化学，映照九型人格。试用版免费。",
-   "schild_zh": "海盐"
+   "schild_zh": "海盐",
+   "rolle": "App aus dem Verlag",
+   "rolle_en": "App from the publisher",
+   "text": "Biochemie nach Dr. W. H. Schüssler im Spiegel des Enneagramms. Probeversion gratis.",
+   "text_en": "Biochemistry after Dr. W. H. Schüssler in the mirror of the Enneagram. Free trial."
   },
   "fuehrung": {
    "name": "Führung mit Fundament",
@@ -677,7 +709,11 @@
    "kurz_uk": "Для керівників: типи лідерства, підготовка до розмови, компас команди. Уже доступно.",
    "schild_uk": "Стерновий",
    "kurz_zh": "为领导者：领导类型、谈话准备、团队罗盘。现已上线。",
-   "schild_zh": "舵手"
+   "schild_zh": "舵手",
+   "rolle": "App aus dem Verlag",
+   "rolle_en": "App from the publisher",
+   "text": "Für Führungskräfte: Führungs­typen, Gesprächs­vorbereitung, Team-Kompass. Jetzt erhältlich.",
+   "text_en": "For leaders: leadership types, conversation prep, team compass. Now available."
   },
   "chrono": {
    "name": "Chrono-Ennea-Typ",
@@ -716,7 +752,11 @@
    "kurz_uk": "Харчування в ритмі органів: китайський годинник органів і еннеаграма.",
    "schild_uk": "Годинник",
    "kurz_zh": "随脏腑节律饮食：中国脏腑时钟与九型人格。",
-   "schild_zh": "时钟"
+   "schild_zh": "时钟",
+   "rolle": "App aus dem Verlag",
+   "rolle_en": "App from the publisher",
+   "text": "Ernährung im Rhythmus der Organe: die chinesische Organuhr und das Enneagramm.",
+   "text_en": "Eating in rhythm with the organs: the Chinese organ clock and the Enneagram."
   },
   "meta": {
    "name": "Meta-Intelligenz",
@@ -755,7 +795,11 @@
    "kurz_sw": "Kuchunguza fikra zako mwenyewe: mazoezi ya kufanya mwenyewe na kipima muda cha ukimya. Kwa lugha nane.",
    "schild_sw": "Mnara wa taa",
    "kurz_ha": "Lura da tunaninka: atisaye da za ka yi da kanka da agogon shiru. Cikin harsuna takwas.",
-   "schild_ha": "Fitilar teku"
+   "schild_ha": "Fitilar teku",
+   "rolle": "App aus dem Verlag",
+   "rolle_en": "App from the publisher",
+   "text": "Das eigene Denken beobachten: Übungen zum Selbermachen und Stille-Zeitgeber. In acht Sprachen.",
+   "text_en": "Observing your own thinking: practices to try yourself and a silence timer. In eight languages."
   },
   "seminar": {
    "name": "Das Seminar – App-Hörbuch",
@@ -793,7 +837,11 @@
    "kurz_sw": "Riwaya ya kusikiliza na kusoma pamoja, kwa sauti ya mwandishi na wahusika 27 wa riwaya.",
    "schild_sw": "Riwaya",
    "kurz_ha": "Littafin labari don saurare da karantawa tare, da muryar marubucin da jarumai 27 na labarin.",
-   "schild_ha": "Labari"
+   "schild_ha": "Labari",
+   "rolle": "App aus dem Verlag",
+   "rolle_en": "App from the publisher",
+   "text": "Der Roman zum Hören und Mitlesen, mit der Stimme des Autors und den 27 Romanfiguren.",
+   "text_en": "The novel to listen to and read along, in the author's voice, with the 27 characters."
   },
   "lexikon": {
    "name": "Enneagramm-Lexikon",
@@ -834,7 +882,9 @@
    "kurz_sw": "Zaidi ya maingizo 6,000 kuhusu aina 9 na aina ndogo 27: utafutaji mpana, uchambuzi na mifumo ya maisha.",
    "schild_sw": "A–Z",
    "kurz_ha": "Kalmomi fiye da 6,000 kan nau’o’i 9 da ƙananan nau’o’i 27: babban bincike, nazari da tsarin rayuwa.",
-   "schild_ha": "A–Z"
+   "schild_ha": "A–Z",
+   "text": "Über 6.000 Stichwörter zu 9 Typen und 27 Subtypen: große Suche, Auswertung und Lebensmuster.",
+   "text_en": "Over 6,000 entries on 9 types and 27 subtypes: comprehensive search, analysis and life patterns."
   },
   "weltreise": {
    "name": "Enneagramm-Weltreise",
@@ -875,7 +925,9 @@
    "kurz_sw": "Nchi 202 kwa aina na aina ndogo: ramani ya dunia, tufe la dunia na mwongozo wa safari. Kwa Kijerumani na Kiingereza.",
    "schild_sw": "Ramani ya dunia",
    "kurz_ha": "Ƙasashe 202 bisa nau’i da ƙaramin nau’i: taswirar duniya, ƙwallon duniya da jagorar tafiya. Da Jamusanci da Turanci.",
-   "schild_ha": "Taswirar duniya"
+   "schild_ha": "Taswirar duniya",
+   "text": "202 Länder nach Typ und Subtyp: Weltkarte, Globus und Reiseführer. Auf Deutsch und Englisch.",
+   "text_en": "202 countries by type and subtype: world map, globe and travel guide. In German and English."
   },
   "zoo": {
    "name": "Enneagramm-Zoo",
@@ -916,7 +968,9 @@
    "kurz_sw": "Wanyama 27, aina ndogo 27: katuni 270 za rangi zenye maandishi na tafsiri, jaribio la wanyama na ulinganisho.",
    "schild_sw": "Safina ya Nuhu",
    "kurz_ha": "Dabbobi 27, ƙananan nau’o’i 27: zane-zanen barkwanci 270 masu launi tare da rubutu da fassara, gwajin dabbobi da kwatanta.",
-   "schild_ha": "Jirgin Nuhu"
+   "schild_ha": "Jirgin Nuhu",
+   "text": "27 Tiere, 27 Subtypen: 270 Cartoons in Farbe mit Text und Deutung, Tier-Test und Vergleich.",
+   "text_en": "27 animals, 27 subtypes: 270 colour cartoons with text and interpretation, animal test and comparison."
   },
   "klangkompass": {
    "name": "Klangkompass",
@@ -957,7 +1011,9 @@
    "kurz_sw": "Zaidi ya nyimbo 1,300 za Detlef Rathmer, zimepangwa kwa aina, silika, hisia, mtindo na albamu. Pamoja na tufe linalodunda.",
    "schild_sw": "Muziki",
    "kurz_ha": "Waƙoƙi fiye da 1,300 na Detlef Rathmer, an tsara su bisa nau’i, ilhami, yanayi, salo da kundi. Da ƙwallo mai bugawa.",
-   "schild_ha": "Kiɗa"
+   "schild_ha": "Kiɗa",
+   "text": "Über 1.300 Lieder von Detlef Rathmer, geordnet nach Typ, Instinkt, Stimmung, Stil und Album. Mit pulsierender Kugel.",
+   "text_en": "Over 1,300 songs by Detlef Rathmer, sorted by type, instinct, mood, style and album. With a pulsing sphere."
   },
   "autogen": {
    "name": "Autogenes Training",
@@ -970,7 +1026,9 @@
    "kurz": "Die sieben Übungen der Grundstufe und die Oberstufe, gesprochen in der Stimme des Autors.",
    "kurz_en": "The seven basic exercises and the advanced level, spoken in the author’s voice.",
    "href": "autogenes-training-app.html",
-   "href_en": "autogenic-training-app.html"
+   "href_en": "autogenic-training-app.html",
+   "text": "Die sieben Übungen der Grundstufe und die Oberstufe, gesprochen in der Stimme des Autors.",
+   "text_en": "The seven basic exercises and the advanced level, spoken in the author’s voice."
   },
   "typenblick": {
    "name": "Typenblick",
@@ -987,7 +1045,9 @@
    "schild_es": "Catalejo",
    "schild_fr": "Longue-vue",
    "href": "typenblick-app.html",
-   "href_en": "type-spotter-app.html"
+   "href_en": "type-spotter-app.html",
+   "text": "Das Enneagramm-Rätsel mit 100 Persönlichkeiten der Geschichte. Jetzt erhältlich.",
+   "text_en": "The Enneagram puzzle with 100 figures from history. Available now."
   },
   "balken": {
    "name": "Der Balken im Auge",
@@ -1000,7 +1060,9 @@
    "kurz": "Ein Einstieg ins Enneagramm: deine erste Spur zum Enneagrammtyp. Jetzt erhältlich.",
    "kurz_en": "A way into the Enneagram: your first clue to your type. Available now.",
    "href": "balken-im-auge-app.html",
-   "href_en": "beam-in-your-eye-app.html"
+   "href_en": "beam-in-your-eye-app.html",
+   "text": "Ein Einstieg ins Enneagramm: deine erste Spur zum Enneagrammtyp. Jetzt erhältlich.",
+   "text_en": "A way into the Enneagram: your first clue to your type. Available now."
   }
  },
  "kategorien": {
@@ -1318,6 +1380,61 @@
    "subtypen",
    "kompass",
    "bluete"
+  ],
+  "enneagramm-zoo": [
+   "zoo",
+   "kompass",
+   "bluete"
+  ],
+  "rathmer-s-grosses-enneagramm-lexikon-von-a-z-taschenbuch": [
+   "lexikon",
+   "kompass",
+   "bluete"
+  ],
+  "heilung-als-erinnerung": [
+   "heilung",
+   "stille",
+   "kompass"
+  ],
+  "der-code-deiner-persoenlichkeit": [
+   "code",
+   "kompass",
+   "bluete"
+  ],
+  "fuehrung-mit-fundament": [
+   "fuehrung",
+   "kompass",
+   "stille"
+  ],
+  "die-sprache-unserer-beziehungen": [
+   "beziehungen",
+   "stille",
+   "kompass"
+  ],
+  "die-sprache-unserer-sexualitaet": [
+   "sexualitaet",
+   "stille",
+   "kompass"
+  ],
+  "chrono-ennea-typ-ernaehrung-im-rhythmus-der-organe": [
+   "chrono",
+   "kompass",
+   "bluete"
+  ],
+  "meta-intelligenz": [
+   "meta",
+   "kompass",
+   "stille"
+  ],
+  "meta-intelligenz-das-hoerbuch": [
+   "meta",
+   "kompass",
+   "stille"
+  ],
+  "rathmer-s-grosses-enneagramm-lexikon-von-a-z-hardcover": [
+   "lexikon",
+   "kompass",
+   "bluete"
   ]
  },
  "seiten": {
@@ -1396,6 +1513,156 @@
   "books-en.html": [
    "kompass",
    "bluete"
+  ],
+  "balken-im-auge-app.html": [
+   "kompass",
+   "typenblick",
+   "code"
+  ],
+  "beam-in-your-eye-app.html": [
+   "kompass",
+   "typenblick",
+   "code"
+  ],
+  "typenblick-app.html": [
+   "balken",
+   "kompass",
+   "zoo"
+  ],
+  "type-spotter-app.html": [
+   "balken",
+   "kompass",
+   "zoo"
+  ],
+  "klangkompass-app.html": [
+   "kompass",
+   "stille"
+  ],
+  "sound-compass-app.html": [
+   "kompass",
+   "stille"
+  ],
+  "enneagramm-weltreise-app.html": [
+   "kompass",
+   "typenblick"
+  ],
+  "enneagram-world-tour-app.html": [
+   "kompass",
+   "typenblick"
+  ],
+  "autogenes-training-app.html": [
+   "stille",
+   "burnout"
+  ],
+  "autogenic-training-app.html": [
+   "stille",
+   "burnout"
+  ],
+  "code-persoenlichkeit-app.html": [
+   "balken",
+   "kompass",
+   "subtypen"
+  ],
+  "code-of-your-personality-app.html": [
+   "balken",
+   "kompass",
+   "subtypen"
+  ],
+  "die-verborgene-dynamik-der-27-subtypen-app.html": [
+   "kompass",
+   "zoo",
+   "code"
+  ],
+  "the-hidden-dynamics-of-the-27-subtypes-app.html": [
+   "kompass",
+   "zoo",
+   "code"
+  ],
+  "enneagramm-zoo-app.html": [
+   "subtypen",
+   "typenblick",
+   "kompass"
+  ],
+  "enneagram-zoo-app.html": [
+   "subtypen",
+   "typenblick",
+   "kompass"
+  ],
+  "die-sprache-unserer-beziehungen-app.html": [
+   "sexualitaet",
+   "kompass"
+  ],
+  "the-language-of-our-relationships-app.html": [
+   "sexualitaet",
+   "kompass"
+  ],
+  "die-sprache-unserer-sexualitaet-app.html": [
+   "beziehungen",
+   "kompass"
+  ],
+  "the-language-of-our-sexuality-app.html": [
+   "beziehungen",
+   "kompass"
+  ],
+  "meta-intelligenz-app.html": [
+   "stille",
+   "kompass"
+  ],
+  "meta-intelligence-app.html": [
+   "stille",
+   "kompass"
+  ],
+  "burnout-wenn-die-stille-brennt-app.html": [
+   "stille",
+   "autogen",
+   "kompass"
+  ],
+  "burnout-when-silence-burns-app.html": [
+   "stille",
+   "autogen",
+   "kompass"
+  ],
+  "fuehrung-mit-fundament-app.html": [
+   "kompass",
+   "code"
+  ],
+  "leadership-with-foundation-app.html": [
+   "kompass",
+   "code"
+  ],
+  "chrono-ennea-typ-app.html": [
+   "biochemie",
+   "kompass"
+  ],
+  "chrono-ennea-type-app.html": [
+   "biochemie",
+   "kompass"
+  ],
+  "heilung-verstehen-app.html": [
+   "bluete",
+   "biochemie",
+   "kompass"
+  ],
+  "understanding-healing-app.html": [
+   "bluete",
+   "biochemie",
+   "kompass"
+  ],
+  "enneagramm-lexikon-app.html": [
+   "kompass",
+   "subtypen"
+  ],
+  "enneagram-lexicon-app.html": [
+   "kompass",
+   "subtypen"
+  ],
+  "in-der-tiefe-der-zeit-app.html": [
+   "subtypen",
+   "kompass"
+  ],
+  "in-the-depth-of-time-audio-app.html": [
+   "subtypen",
+   "kompass"
   ]
  },
  "praxis_seiten": {
