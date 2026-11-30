@@ -1,4 +1,4 @@
-/* Verweise zwischen Büchern, Apps, Verlag und Praxis: Liste kommt aus verknuepfungen.json?v=3 */
+/* Verweise zwischen Büchern, Apps, Verlag und Praxis: Liste kommt aus verknuepfungen.json?v=4 */
 (function(){
   var h=location.hostname, loc=(h==='localhost'||h==='127.0.0.1');
   var isPraxis=/psychologische-homoeopathie/.test(h)||(loc&&/^(8081|8091)$/.test(location.port));
@@ -39,7 +39,7 @@
     var main=document.querySelector('main');var foot=document.querySelector('footer,.site-footer');
     if(main)main.appendChild(sec);else if(foot)foot.parentNode.insertBefore(sec,foot);else document.body.appendChild(sec);
   }
-  function go(){fetch(VERLAG+'verknuepfungen.json?v=3',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(d){
+  function go(){fetch(VERLAG+'verknuepfungen.json?v=4',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(d){
     if(path==='buch.html'){var c=document.getElementById('buch-container');if(c&&!c.children.length){var mo=new MutationObserver(function(){if(c.children.length){mo.disconnect();render(d)}});mo.observe(c,{childList:true});return}}
     render(d)}).catch(function(){})}
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();
