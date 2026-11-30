@@ -1363,8 +1363,9 @@
    "bluete"
   ],
   "the-code-of-your-personality": [
-   "kompass",
-   "bluete"
+   "code",
+   "balken",
+   "typenblick"
   ],
   "das-seminar-wenn-masken-fallen": [
    "seminar",
@@ -1452,6 +1453,11 @@
    "kompass"
   ],
   "wer-du-wirklich-bist-band-3": [
+   "balken",
+   "typenblick",
+   "kompass"
+  ],
+  "motivational-enneagram-type-test-english": [
    "balken",
    "typenblick",
    "kompass"
@@ -1830,5 +1836,10 @@
     "seminar"
    ]
   }
+ ],
+ "buecher_en": [
+  "motivational-enneagram-type-test-english",
+  "the-code-of-your-personality",
+  "the-hidden-dynamics-of-the-27-subtypes"
  ]
 }

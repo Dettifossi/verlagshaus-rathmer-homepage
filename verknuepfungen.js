@@ -1,4 +1,4 @@
-/* Verweise zwischen Büchern, Apps, Verlag und Praxis: Liste kommt aus verknuepfungen.json?v=4 */
+/* Verweise zwischen Büchern, Apps, Verlag und Praxis: Liste kommt aus verknuepfungen.json?v=5 */
 (function(){
   var h=location.hostname, loc=(h==='localhost'||h==='127.0.0.1');
   var isPraxis=/psychologische-homoeopathie/.test(h)||(loc&&/^(8081|8091)$/.test(location.port));
@@ -23,6 +23,7 @@
     return d.seiten[path]||[];
   }
   function render(d){
+    if(slug&&(d.buecher_en||[]).indexOf(slug)>=0)EN=true; /* englische Buchausgaben: englische Apps zeigen */
     var list=ids(d).filter(function(id){var p=d.produkte[id];if(!p||p.bald||!(EN?p.href_en:p.href))return false;if(EN&&!p.name_en)return false;return true}).slice(0,3);
     if(!list.length||document.querySelector('.vk-weiter'))return;
     var sec=document.createElement('aside');sec.className='vk-weiter'+(isPraxis?' vk-praxis':'');sec.setAttribute('aria-label',EN?'Continue exploring':'Weiterführend');
@@ -39,7 +40,7 @@
     var main=document.querySelector('main');var foot=document.querySelector('footer,.site-footer');
     if(main)main.appendChild(sec);else if(foot)foot.parentNode.insertBefore(sec,foot);else document.body.appendChild(sec);
   }
-  function go(){fetch(VERLAG+'verknuepfungen.json?v=4',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(d){
+  function go(){fetch(VERLAG+'verknuepfungen.json?v=5',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(d){
     if(path==='buch.html'){var c=document.getElementById('buch-container');if(c&&!c.children.length){var mo=new MutationObserver(function(){if(c.children.length){mo.disconnect();render(d)}});mo.observe(c,{childList:true});return}}
     render(d)}).catch(function(){})}
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();
