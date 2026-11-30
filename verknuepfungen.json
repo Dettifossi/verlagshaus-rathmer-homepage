@@ -1063,6 +1063,19 @@
    "href_en": "beam-in-your-eye-app.html",
    "text": "Ein Einstieg ins Enneagramm: deine erste Spur zum Enneagrammtyp. Jetzt erhältlich.",
    "text_en": "A way into the Enneagram: your first clue to your type. Available now."
+  },
+  "eltern": {
+   "name": "Enneagramm für Eltern",
+   "name_en": "Enneagram for Parents",
+   "rolle": "Ihr Kind verstehen",
+   "rolle_en": "Understanding your child",
+   "icon": "images/icons/enneagramm-fuer-eltern.png",
+   "schild": "Elternblick",
+   "schild_en": "Parents’ eye",
+   "kurz": "Neun Typen, 27 Subtypen, Alltagsszenen und Tagebuch: was steckt hinter dem Verhalten Ihres Kindes?",
+   "kurz_en": "Nine types, 27 subtypes, everyday scenes and a journal: what is behind your child’s behaviour?",
+   "href": "enneagramm-fuer-eltern-app.html",
+   "href_en": "enneagram-for-parents-app.html"
   }
  },
  "kategorien": {
@@ -1721,6 +1734,7 @@
   "weltreise",
   "typenblick",
   "balken",
+  "eltern",
   "code",
   "subtypen",
   "zoo",
@@ -1792,7 +1806,8 @@
     "klangkompass",
     "weltreise",
     "typenblick",
-    "balken"
+    "balken",
+    "eltern"
    ]
   },
   {
