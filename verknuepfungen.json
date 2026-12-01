@@ -411,6 +411,19 @@
    "kurz_ha": "Fahimtar Enneagram ta sabuwar hanya. Cikin harsuna takwas.",
    "schild_ha": "Taswirar teku"
   },
+  "tritypen": {
+   "name": "Tritypen des Enneagramms",
+   "name_en": "Enneagram Tritypes",
+   "rolle": "Bauch, Herz und Kopf",
+   "rolle_en": "Gut, heart and head",
+   "icon": "images/icons/tritypen-des-enneagramms.png",
+   "schild": "Dreiklang",
+   "schild_en": "Triad",
+   "kurz": "Alle 27 Tritypen: wer führt und wofür man Sie halten kann.",
+   "kurz_en": "All 27 tritypes: who leads and what people may take you for.",
+   "href": "tritypen-des-enneagramms-app.html",
+   "href_en": "tritypen-enneagram-app.html"
+  },
   "code": {
    "name": "Der Code deiner Persönlichkeit",
    "name_en": "The Code of Your Personality",
@@ -1737,6 +1750,7 @@
   "eltern",
   "code",
   "subtypen",
+  "tritypen",
   "zoo",
   "beziehungen",
   "sexualitaet",
@@ -1817,6 +1831,7 @@
    "apps": [
     "code",
     "subtypen",
+    "tritypen",
     "zoo",
     "beziehungen",
     "sexualitaet",
