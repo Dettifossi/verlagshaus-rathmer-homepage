@@ -1091,6 +1091,19 @@
    "kurz_en": "Nine types, 27 subtypes, everyday scenes and a journal: what is behind your child’s behaviour?",
    "href": "enneagramm-fuer-eltern-app.html",
    "href_en": "enneagram-for-parents-app.html"
+  },
+  "bitcoin": {
+   "name": "Bitcoin verstehen",
+   "icon": "images/icons/bitcoin-app.png",
+   "rolle": "App aus dem Verlag",
+   "text": "Das Enneagramm und das Geld: Wissen über Bitcoin und der Blick auf dich selbst. Gratis-Version.",
+   "kurz": "Das Enneagramm und das Geld: Wissen über Bitcoin und der Blick auf dich selbst. Gratis-Version.",
+   "kurz_en": "The Enneagram and money. Currently in German only.",
+   "schild": "Zahlmeister",
+   "schild_en": "Purser",
+   "erkl": "Auf Schiffen führt der Zahlmeister die Kasse.",
+   "erkl_en": "On ships the purser looks after the money.",
+   "href": "bitcoin-verstehen-app.html"
   }
  },
  "kategorien": {
@@ -1759,6 +1772,7 @@
   "meta",
   "burnout",
   "fuehrung",
+  "bitcoin",
   "chrono",
   "heilung",
   "bluete",
@@ -1840,6 +1854,7 @@
     "meta",
     "burnout",
     "fuehrung",
+    "bitcoin",
     "chrono",
     "heilung",
     "bluete",
