@@ -1098,12 +1098,16 @@
    "rolle": "App aus dem Verlag",
    "text": "Das Enneagramm und das Geld: Wissen über Bitcoin und der Blick auf dich selbst. Gratis-Version.",
    "kurz": "Das Enneagramm und das Geld: Wissen über Bitcoin und der Blick auf dich selbst. Gratis-Version.",
-   "kurz_en": "The Enneagram and money. Currently in German only.",
+   "kurz_en": "The Enneagram and money: Bitcoin and a look at yourself. Free version.",
    "schild": "Zahlmeister",
    "schild_en": "Purser",
    "erkl": "Auf Schiffen führt der Zahlmeister die Kasse.",
    "erkl_en": "On ships the purser looks after the money.",
-   "href": "bitcoin-verstehen-app.html"
+   "href": "bitcoin-verstehen-app.html",
+   "name_en": "Understanding Bitcoin",
+   "rolle_en": "App from the publisher",
+   "text_en": "The Enneagram and money: Bitcoin and a look at yourself. Free version.",
+   "href_en": "understanding-bitcoin-app.html"
   }
  },
  "kategorien": {
