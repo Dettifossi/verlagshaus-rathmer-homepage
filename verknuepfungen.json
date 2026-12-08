@@ -1108,6 +1108,19 @@
    "rolle_en": "App from the publisher",
    "text_en": "The Enneagram and money: Bitcoin and a look at yourself. Free version.",
    "href_en": "understanding-bitcoin-app.html"
+  },
+  "gegenwart": {
+   "name": "Die ewige Gegenwart",
+   "name_en": "The Eternal Present",
+   "rolle": "Zeit, Ich und was bleibt",
+   "rolle_en": "Time, the self, what remains",
+   "icon": "images/icons/ewige-gegenwart.png",
+   "schild": "Stille",
+   "schild_en": "Stillness",
+   "kurz": "Ein Buch über Zeit, Ich und das, was bleibt: Physik, Philosophie und Mystik nebeneinander.",
+   "kurz_en": "A book on time, the self and what remains: physics, philosophy and mysticism side by side.",
+   "href": "ewige-gegenwart-app.html",
+   "href_en": "eternal-present-app.html"
   }
  },
  "kategorien": {
@@ -1783,6 +1796,7 @@
   "biochemie",
   "aromatherapie",
   "stille",
+  "gegenwart",
   "lexikon",
   "repertorium",
   "erepertorium",
@@ -1864,7 +1878,8 @@
     "bluete",
     "biochemie",
     "aromatherapie",
-    "stille"
+    "stille",
+    "gegenwart"
    ]
   },
   {
