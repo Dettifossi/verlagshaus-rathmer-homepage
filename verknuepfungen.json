@@ -1121,6 +1121,21 @@
    "kurz_en": "A book on time, the self and what remains: physics, philosophy and mysticism side by side.",
    "href": "ewige-gegenwart-app.html",
    "href_en": "eternal-present-app.html"
+  },
+  "schlafgut": {
+   "name": "Schlaf gut",
+   "name_en": "Sleep Well",
+   "rolle": "Die Nacht",
+   "rolle_en": "The night",
+   "icon": "images/icons/schlafgut.png",
+   "schild": "Nachtlicht",
+   "schild_en": "Night light",
+   "kurz": "Ruhige Worte, Geschichten und Wiegenlieder für die Nacht. Erste Geschichte frei.",
+   "kurz_en": "Quiet words, stories and lullabies for the night. First story free.",
+   "href": "schlaf-gut-app.html",
+   "href_en": "sleep-well-app.html",
+   "text": "Ruhige Worte, Geschichten und Wiegenlieder für die Nacht. Erste Geschichte frei.",
+   "text_en": "Quiet words, stories and lullabies for the night. First story free."
   }
  },
  "kategorien": {
@@ -1756,6 +1771,14 @@
   "eternal-present-app.html": [
    "stille",
    "kompass"
+  ],
+  "schlaf-gut-app.html": [
+   "autogen",
+   "stille"
+  ],
+  "sleep-well-app.html": [
+   "autogen",
+   "stille"
   ]
  },
  "praxis_seiten": {
@@ -1810,6 +1833,7 @@
   "repertorium",
   "erepertorium",
   "autogen",
+  "schlafgut",
   "hoerapp",
   "seminar"
  ],
@@ -1907,6 +1931,7 @@
    "name_en": "To listen",
    "apps": [
     "autogen",
+    "schlafgut",
     "hoerapp",
     "seminar"
    ]
