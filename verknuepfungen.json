@@ -644,8 +644,8 @@
    "name": "Enneagramm-Biochemie",
    "name_en": "Enneagram Biochemistry",
    "icon": "images/icons/biochemie-app.png",
-   "kurz": "Biochemie nach Dr. W. H. Schüssler im Spiegel des Enneagramms. Probeversion gratis.",
-   "kurz_en": "Biochemistry after Dr. W. H. Schüssler in the mirror of the Enneagram. Free trial.",
+   "kurz": "Biochemie nach Dr. W. H. Schüssler im Spiegel des Enneagramms. Probeversion gratis. In acht Sprachen.",
+   "kurz_en": "Biochemistry after Dr. W. H. Schüssler in the mirror of the Enneagram. Free trial. In eight languages.",
    "schild": "Seesalz",
    "schild_en": "Sea Salt",
    "href": "https://enneagramm-biochemie.9rathmer.workers.dev/start",
@@ -680,8 +680,8 @@
    "schild_zh": "海盐",
    "rolle": "App aus dem Verlag",
    "rolle_en": "App from the publisher",
-   "text": "Biochemie nach Dr. W. H. Schüssler im Spiegel des Enneagramms. Probeversion gratis.",
-   "text_en": "Biochemistry after Dr. W. H. Schüssler in the mirror of the Enneagram. Free trial."
+   "text": "Biochemie nach Dr. W. H. Schüssler im Spiegel des Enneagramms. Probeversion gratis. In acht Sprachen.",
+   "text_en": "Biochemistry after Dr. W. H. Schüssler in the mirror of the Enneagram. Free trial. In eight languages."
   },
   "fuehrung": {
    "name": "Führung mit Fundament",
