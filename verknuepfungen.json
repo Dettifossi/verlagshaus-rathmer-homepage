@@ -1150,7 +1150,9 @@
    "href": "naturwunder.html",
    "href_en": "naturwunder-en.html",
    "text": "Die App zum Jahreslauf: Bauernregeln, Mond, Jahreszeiten und Heilpflanzen für jeden Tag.",
-   "text_en": "The app for the course of the year: farmers’ rules, moon, seasons and medicinal plants for every day."
+   "text_en": "The app for the course of the year: farmers’ rules, moon, seasons and medicinal plants for every day.",
+   "preis": "Bald: 12,99 € Einführungspreis, später 14,99 €",
+   "preis_en": "Soon: €12.99 introductory price, later €14.99"
   },
   "guterhoffnung": {
    "name": "Guter Hoffnung",
@@ -1164,7 +1166,9 @@
    "kurz_en": "A companion through pregnancy, birth and the first weeks after.",
    "bald": true,
    "text": "Eine Begleiterin durch Schwangerschaft, Geburt und die erste Zeit danach.",
-   "text_en": "A companion through pregnancy, birth and the first weeks after."
+   "text_en": "A companion through pregnancy, birth and the first weeks after.",
+   "preis": "Bald: 12,99 € Einführungspreis, später 14,99 €",
+   "preis_en": "Soon: €12.99 introductory price, later €14.99"
   }
  },
  "kategorien": {
