@@ -35,42 +35,58 @@
   <div class="nav-inner">
     <a href="index-en.html" class="nav-logo"><img decoding="async" width="120" height="140" src="Logo-vr-klein.png" alt="VR" class="nav-logo-img"><span class="nav-logo-text">Verlagshaus <span class="nav-logo-name">Rathmer</span></span></a>
     <button class="nav-toggle" id="navToggle" aria-label="Open menu"><span></span><span></span><span></span></button>
-    <ul class="nav-links" id="navLinks"><li><a href="index-en.html">Home</a></li><li><a href="books-en.html" class="active">Books</a></li><li><a href="apps-en.html">Apps</a></li><li><a href="about-en.html">About the author</a></li><li><a href="contact-en.html">Contact</a></li><li class="lang-switch"><a href="index.html" hreflang="de" lang="de">🇩🇪 DE</a></li></ul>
+    <ul class="nav-links" id="navLinks"><li><a href="index-en.html">Home</a></li><li><a href="books-en.html" class="active">Books</a></li><li><a href="apps-en.html">Apps</a></li><li><a href="about-en.html">About the author</a></li><li><a href="contact-en.html">Contact</a></li><li class="lang-switch"><a href="naturwunder.html" hreflang="de" lang="de">🇩🇪 DE</a></li></ul>
   </div>
 </nav>
-<header class="page-hero">
-  <img class="hero-deco hero-deco-bl" src="deco-spines.svg" alt="" aria-hidden="true">
-  <img class="hero-deco hero-deco-br" src="deco-spines.svg" alt="" aria-hidden="true">
-  <p class="eyebrow">Verlagshaus Rathmer</p>
-  <h1>Naturwunder</h1>
-  <p>The app for the course of the year: farmers’ rules, moon, seasons, medicinal plants and home remedies for every day.</p>
-</header>
 <style>
-.nw-wrap{max-width:1000px;margin:0 auto;padding:0 1.2rem 2.5rem}
-.nw-lead{font-size:1.25rem;line-height:1.6;color:var(--anthracite);margin:2rem 0 1rem}
-.nw-btns{display:flex;flex-wrap:wrap;gap:.7rem;margin:1rem 0 1.6rem}
-.nw-btn{display:inline-block;padding:.85rem 1.7rem;border-radius:8px;font-weight:700;text-decoration:none;font-size:1rem;background:#2f6f5a;color:#fff}
-.nw-btn.alt{background:#fff;color:#2f6f5a;border:2px solid #2f6f5a}
-.nw-h2{font-size:1.7rem;margin:2.2rem 0 .5rem;color:var(--anthracite)}
-.nw-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.1rem;margin:1rem 0 1.6rem}
-.nw-card{background:#fff;border:1px solid #d6e6dd;border-radius:14px;padding:1.2rem 1.35rem}
-.nw-card h3{margin:0 0 .4rem;font-size:1.12rem;color:#2f6f5a}.nw-card p{margin:0;line-height:1.55;color:#333}
-.nw-clips{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.4rem;margin:1rem 0 1.5rem}
-.nw-clip{background:#fff;border:1px solid #d6e6dd;border-radius:14px;overflow:hidden}
-.nw-clip video{display:block;width:100%;background:#000;max-height:520px}
-.nw-clip div{padding:1rem 1.2rem}.nw-clip h3{margin:0 0 .3rem;color:#2f6f5a;font-size:1.1rem}.nw-clip p{margin:0;line-height:1.5;color:#333}
-.nw-note{font-size:.85rem;color:#666;line-height:1.5;margin:1.6rem 0 0}
+.nw-hero{background:linear-gradient(180deg,rgba(14,32,22,.62),rgba(14,32,22,.86)),url(images/naturwunder-app/kopf.jpg) center/cover;color:#eef4ea;text-align:center;padding:4rem 1.5rem 3rem;border-bottom:3px solid #9fcf8a}
+.nw-hero img{display:block;margin:0 auto;width:112px;height:112px;border-radius:26px;box-shadow:0 0 0 2px rgba(190,225,170,.8),0 12px 34px rgba(0,0,0,.45)}
+.nw-hero h1{font-size:2.7rem;margin:1.1rem 0 .2rem;color:#fff;font-weight:400}
+.nw-hero .nw-auge{color:#cfe8bf;letter-spacing:.2em;text-transform:uppercase;font-size:.8rem;font-weight:700;margin:0 0 1rem}
+.nw-hero .nw-tag{font-style:italic;font-size:1.35rem;color:#cfe8bf;margin:0 0 .9rem}
+.nw-hero .nw-lead{max-width:680px;margin:0 auto 1.4rem;color:#eef4ea;font-size:1.12rem;line-height:1.6}
+.nw-btn{display:inline-block;margin:.35rem;padding:.85rem 1.9rem;border-radius:40px;font-weight:700;text-decoration:none;background:#a8d58f;color:#12261b}
+.nw-btn.hell{background:#fffdf6;border:2px solid #a8d58f}
+.nw-klein{font-size:.88rem;color:#d4e3cf;max-width:640px;margin:1rem auto 0;line-height:1.55}
+.nw-sec{max-width:960px;margin:0 auto;padding:2.6rem 1.2rem 0}
+.nw-sec h2{color:#2a5a41;font-size:1.75rem;margin:0 0 .4rem;font-weight:400}
+.nw-sec .nw-unter{color:#566457;margin:0 0 1.2rem;line-height:1.55}
+.nw-jahr{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.nw-jahr figure,.nw-shots figure{margin:0}
+.nw-jahr img{width:100%;height:auto;border-radius:14px;display:block;box-shadow:0 6px 18px rgba(18,38,27,.18)}
+.nw-shots{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.nw-shots img{width:100%;height:auto;border-radius:20px;border:6px solid #17261c;display:block;box-shadow:0 10px 24px rgba(18,38,27,.28)}
+.nw-jahr figcaption,.nw-shots figcaption{font-size:.88rem;color:#566457;margin-top:.45rem;text-align:center}
+@media(max-width:760px){.nw-jahr,.nw-shots{grid-template-columns:repeat(2,1fr)}}
+.nw-feats{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}@media(max-width:640px){.nw-feats{grid-template-columns:1fr}}
+.nw-f,.nw-box{background:#fffdf7;border:1px solid #dde5d3;border-radius:12px;padding:1rem 1.2rem;line-height:1.55}
+.nw-f{border-left:4px solid #7fb069}.nw-f b{color:#2a5a41}.nw-f p{margin:.3rem 0 0;color:#4c584d}
+.nw-clips{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.2rem}
+.nw-clip{background:#fffdf7;border:1px solid #dde5d3;border-radius:14px;overflow:hidden}
+.nw-clip video{display:block;width:100%;background:#000;max-height:520px}.nw-clip div{padding:.9rem 1.2rem}.nw-clip h3{margin:0 0 .3rem;color:#2a5a41;font-size:1.1rem}.nw-clip p{margin:0;line-height:1.5}
+.nw-preis{text-align:center;background:#1f3a2b;color:#eef4ea;border-radius:16px;padding:2rem 1.2rem}
+.nw-preis b{display:block;font-size:1.7rem;margin:0 0 .3rem}
+.nw-au img{width:90px;height:112px;object-fit:cover;border-radius:8px;border:2px solid #7fb069;float:left;margin:0 .9rem .3rem 0}
+.nw-hinweis{max-width:960px;margin:2.6rem auto 2.5rem;padding:1.2rem 1.2rem 0;border-top:1px solid #dde5d3;font-size:.82rem;line-height:1.55;color:#566457}
 </style>
-<section class="section"><div class="nw-wrap">
-  <p class="nw-lead">Naturwunder shows what nature has to say today: the Lostag of the day, moon and sun, the weather where you are, and a farmers’ rule, each with an assessment of how much truth is in it. The app accompanies the book “Der ewige Kalender der Naturwunder” and runs on your phone like an app of its own.</p>
-  <p class="nw-preis" style="font-weight:700;color:#2f6f5a;margin:.4rem 0 0">Full version at the introductory price of €12.99, later €14.99. The “Today” page is free.</p>
-  <div class="nw-btns"><a class="nw-btn" href="https://naturwunder.9rathmer.workers.dev/?lang=en" rel="noopener">Open Naturwunder</a><a class="nw-btn alt" href="/buch/der-ewige-kalender-der-naturwunder.html">About the book</a></div>
-  <h2 class="nw-h2">What the app offers</h2>
-  <div class="nw-grid"><div class="nw-card"><h3>Today</h3><p>Photo, weather, moon, sun, Lostag and farmers’ rule of the day.</p></div><div class="nw-card"><h3>Calendar</h3><p>All Lostage and nature days of the year at a glance.</p></div><div class="nw-card"><h3>Farmers’ rules</h3><p>More than 600 rules, each assessed: proven, partly confirmed, folk custom or disproven.</p></div><div class="nw-card"><h3>Home remedies</h3><p>179 teas, compresses and tips, with advice on when to see a doctor.</p></div><div class="nw-card"><h3>Knowledge</h3><p>Rauhnächte, solstices, the moon, folk medicine and the nine cycles of life, each topic with a short film.</p></div><div class="nw-card"><h3>My year</h3><p>A nature journal with photos, a card with moon and zodiac sign for any date to send on, sky events and a daily quiz on weather lore. Everything stays on your own device.</p></div><div class="nw-card"><h3>Bilingual</h3><p>German and English, switch with one tap.</p></div></div>
-  <h2 class="nw-h2">Naturwunder in motion</h2>
-  <div class="nw-clips"><div class="nw-clip"><video controls preload="none" playsinline poster="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/videos/web-naturwunder-rundgang-en-poster.jpg" aria-label="Naturwunder in two minutes"><source src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/videos/web-naturwunder-rundgang-en.mp4" type="video/mp4"></video><div><h3>Naturwunder in two minutes</h3><p>A tour through Today, Calendar, Farmers’ rules, Home remedies, Knowledge, Search and the colours of the app.</p></div></div><div class="nw-clip"><video controls preload="none" playsinline poster="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/videos/web-naturwunder-zyklen-en-poster.jpg" aria-label="The nine cycles of life"><source src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/videos/web-naturwunder-zyklen-en.mp4" type="video/mp4"></video><div><h3>The nine cycles of life</h3><p>Nine stages of nine years each, from childhood to completion: an interpretive model by Detlef Rathmer, described in detail in the Knowledge section of the app.</p></div></div></div>
-  <p class="nw-note">Music: original pieces by Detlef Rathmer. Naturwunder does not replace medical advice. Weather data: Deutscher Wetterdienst (German weather service).</p>
-</div></section>
+<main>
+<section class="nw-hero">
+  <p class="nw-auge">The app for the course of the year</p>
+  <img src="images/icons/naturwunder.png" alt="Naturwunder" width="112" height="112">
+  <h1>Naturwunder</h1>
+  <p class="nw-tag">What nature has to tell today.</p>
+  <p class="nw-lead">For centuries farmers watched the weather, the moon and the seasons. Their sayings, weather-lore days and home remedies are here for every day, next to the weather where you are. With each saying you can read how much there is to it.</p>
+  <p><a class="nw-btn" href="https://naturwunder.9rathmer.workers.dev/?lang=en" rel="noopener">Look around for free</a><a class="nw-btn hell" href="https://buy.stripe.com/eVqdR96gE8WuctI9jl4gh0c" rel="noopener">Unlock everything: €12.99</a></p>
+  <p class="nw-klein">The “Today” page with photo, weather, moon, sun and the farmers’ rule of the day is free. The full version costs €12.99 once (introductory price, later €14.99), no subscription. Access for at least 12 months from purchase. In English and German.</p>
+</section>
+<section class="nw-sec"><h2>A look inside</h2><p class="nw-unter">This is Naturwunder on a phone.</p><div class="nw-shots"><figure><img src="images/naturwunder-app/en-1.jpg" alt="Today: weather, moon and sun" width="480" height="1043" loading="lazy"><figcaption>Today: weather, moon and sun</figcaption></figure><figure><img src="images/naturwunder-app/en-2.jpg" alt="The calendar with its lore days" width="480" height="1043" loading="lazy"><figcaption>The calendar with its lore days</figcaption></figure><figure><img src="images/naturwunder-app/en-3.jpg" alt="600 farmers’ rules" width="480" height="1043" loading="lazy"><figcaption>600 farmers’ rules</figcaption></figure><figure><img src="images/naturwunder-app/en-4.jpg" alt="179 home remedies" width="480" height="1043" loading="lazy"><figcaption>179 home remedies</figcaption></figure><figure><img src="images/naturwunder-app/en-5.jpg" alt="Knowledge about the year" width="480" height="1043" loading="lazy"><figcaption>Knowledge about the year</figcaption></figure><figure><img src="images/naturwunder-app/en-6.jpg" alt="My year" width="480" height="1043" loading="lazy"><figcaption>My year</figcaption></figure></div></section>
+<section class="nw-sec"><h2>What you find in the app</h2><div class="nw-feats"><div class="nw-f"><b>600 farmers’ rules</b><p>Sorted by month and rated: proven, partly confirmed, custom or disproved. Most are custom, some have held up.</p></div><div class="nw-f"><b>Lore days and nature days</b><p>The calendar shows on which days farmers watched the weather and what they read from it.</p></div><div class="nw-f"><b>179 home remedies</b><p>Teas, compresses and tips, each with a note on how well it is supported and when to see a doctor.</p></div><div class="nw-f"><b>Knowledge</b><p>The Twelve Nights, solstices, the moon, folk medicine and the nine cycles of life, with short films.</p></div><div class="nw-f"><b>My year</b><p>A nature diary with photos, a day card to send, events in the sky and a daily quiz. Your entries stay on your device.</p></div><div class="nw-f"><b>On your phone</b><p>Open it in the browser, choose “Add to Home Screen”, and Naturwunder sits on your phone like an app.</p></div></div></section>
+<section class="nw-sec"><h2>Through the whole year</h2><p class="nw-unter">The pictures in the app change with the seasons.</p><div class="nw-jahr"><figure><img src="images/naturwunder-app/jahr-1.jpg" alt="Spring" width="640" height="440" loading="lazy"><figcaption>Spring</figcaption></figure><figure><img src="images/naturwunder-app/jahr-2.jpg" alt="Summer" width="640" height="440" loading="lazy"><figcaption>Summer</figcaption></figure><figure><img src="images/naturwunder-app/jahr-3.jpg" alt="Autumn" width="640" height="440" loading="lazy"><figcaption>Autumn</figcaption></figure><figure><img src="images/naturwunder-app/jahr-4.jpg" alt="Winter" width="640" height="440" loading="lazy"><figcaption>Winter</figcaption></figure></div></section>
+<section class="nw-sec"><h2>Naturwunder in motion</h2><div class="nw-clips"><div class="nw-clip"><video controls preload="none" playsinline poster="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/videos/web-naturwunder-rundgang-en-poster.jpg" aria-label="Naturwunder in two minutes"><source src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/videos/web-naturwunder-rundgang-en.mp4" type="video/mp4"></video><div><h3>Naturwunder in two minutes</h3><p>A tour through the sections and colours of the app.</p></div></div><div class="nw-clip"><video controls preload="none" playsinline poster="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/videos/web-naturwunder-zyklen-en-poster.jpg" aria-label="The nine cycles of life"><source src="https://pub-2851309644cc48aea2a2ae780b41b196.r2.dev/assets/videos/web-naturwunder-zyklen-en.mp4" type="video/mp4"></video><div><h3>The nine cycles of life</h3><p>Nine stages of nine years each, from childhood to completion: a model by Detlef Rathmer.</p></div></div></div></section>
+<section class="nw-sec"><div class="nw-preis"><h2 style="color:#fff">The whole year in one app</h2><b>Introductory price €12.99, later €14.99</b><p>Pay once, no subscription. Access for at least 12 months from purchase.</p><p><a class="nw-btn" href="https://buy.stripe.com/eVqdR96gE8WuctI9jl4gh0c" rel="noopener">Unlock everything: €12.99</a><a class="nw-btn hell" href="https://naturwunder.9rathmer.workers.dev/?lang=en" rel="noopener">Look around for free</a></p></div></section>
+<section class="nw-sec"><h2>The book behind the app</h2><div class="nw-box"><p style="margin:0 0 .6rem">The app accompanies Detlef Rathmer’s book <em>Der ewige Kalender der Naturwunder</em> (in German).</p><a href="/buch/der-ewige-kalender-der-naturwunder.html" style="color:#2a5a41;font-weight:700">About the book →</a></div></section>
+<section class="nw-sec"><h2>The author</h2><div class="nw-box nw-au" style="overflow:hidden"><img src="images/fuehrung-app/detlef.jpg" alt="Detlef Rathmer" loading="lazy"><b>Detlef Rathmer</b><br>Non-fiction author, Enneagram expert, lecturer and coach. A naturopathic practitioner (Heilpraktiker) since 2000, focusing on classical homeopathy.</div></section>
+<p class="nw-hinweis"><b>Note:</b> Naturwunder does not replace medical advice. Farmers’ rules are handed-down observations, not a weather forecast. Weather data: Deutscher Wetterdienst (German weather service). Photos: Pixabay. Music: original pieces by Detlef Rathmer.</p>
+</main>
 <footer class="site-footer">
   <div class="footer-inner">
     <span class="footer-logo"><img decoding="async" width="120" height="140" src="Logo-vr-klein.png" alt="VR" class="footer-logo-img">Verlagshaus Rathmer</span>
