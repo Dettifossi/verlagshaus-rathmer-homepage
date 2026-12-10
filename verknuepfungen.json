@@ -1155,18 +1155,18 @@
    "preis_en": "Soon: €12.99 introductory price, later €14.99"
   },
   "guterhoffnung": {
-   "name": "Guter Hoffnung",
-   "name_en": "In Good Hope",
+   "name": "Bis du da bist",
+   "name_en": "Until You’re Here",
    "rolle": "App aus dem Verlag",
    "rolle_en": "App from the publisher",
    "icon": "images/icons/guter-hoffnung.png",
    "schild": "Bald",
    "schild_en": "Coming soon",
-   "kurz": "Eine Begleiterin durch Schwangerschaft, Geburt und die erste Zeit danach.",
-   "kurz_en": "A companion through pregnancy, birth and the first weeks after.",
+   "kurz": "In guter Hoffnung durch Schwangerschaft und Geburt.",
+   "kurz_en": "In good hope through pregnancy and birth.",
    "bald": true,
-   "text": "Eine Begleiterin durch Schwangerschaft, Geburt und die erste Zeit danach.",
-   "text_en": "A companion through pregnancy, birth and the first weeks after.",
+   "text": "In guter Hoffnung durch Schwangerschaft und Geburt.",
+   "text_en": "In good hope through pregnancy and birth.",
    "preis": "Bald: 12,99 € Einführungspreis, später 14,99 €",
    "preis_en": "Soon: €12.99 introductory price, later €14.99"
   }
