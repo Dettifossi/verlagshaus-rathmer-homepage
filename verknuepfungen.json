@@ -1136,6 +1136,35 @@
    "href_en": "sleep-well-app.html",
    "text": "Ruhige Worte, Geschichten und Wiegenlieder für die Nacht. Erste Geschichte frei.",
    "text_en": "Quiet words, stories and lullabies for the night. First story free."
+  },
+  "naturwunder": {
+   "name": "Naturwunder",
+   "name_en": "Naturwunder",
+   "rolle": "App aus dem Verlag",
+   "rolle_en": "App from the publisher",
+   "icon": "images/icons/naturwunder.png",
+   "schild": "Jahreslauf",
+   "schild_en": "Seasons",
+   "kurz": "Die App zum Jahreslauf: Bauernregeln, Mond, Jahreszeiten und Heilpflanzen für jeden Tag.",
+   "kurz_en": "The app for the course of the year: farmers’ rules, moon, seasons and medicinal plants for every day.",
+   "href": "naturwunder.html",
+   "href_en": "naturwunder-en.html",
+   "text": "Die App zum Jahreslauf: Bauernregeln, Mond, Jahreszeiten und Heilpflanzen für jeden Tag.",
+   "text_en": "The app for the course of the year: farmers’ rules, moon, seasons and medicinal plants for every day."
+  },
+  "guterhoffnung": {
+   "name": "Guter Hoffnung",
+   "name_en": "In Good Hope",
+   "rolle": "App aus dem Verlag",
+   "rolle_en": "App from the publisher",
+   "icon": "images/icons/guter-hoffnung.png",
+   "schild": "Bald",
+   "schild_en": "Coming soon",
+   "kurz": "Eine Begleiterin durch Schwangerschaft, Geburt und die erste Zeit danach.",
+   "kurz_en": "A companion through pregnancy, birth and the first weeks after.",
+   "bald": true,
+   "text": "Eine Begleiterin durch Schwangerschaft, Geburt und die erste Zeit danach.",
+   "text_en": "A companion through pregnancy, birth and the first weeks after."
   }
  },
  "kategorien": {
@@ -1829,9 +1858,11 @@
   "aromatherapie",
   "stille",
   "gegenwart",
+  "naturwunder",
   "lexikon",
   "repertorium",
   "erepertorium",
+  "guterhoffnung",
   "autogen",
   "schlafgut",
   "hoerapp",
@@ -1912,7 +1943,8 @@
     "biochemie",
     "aromatherapie",
     "stille",
-    "gegenwart"
+    "gegenwart",
+    "naturwunder"
    ]
   },
   {
@@ -1922,7 +1954,8 @@
    "apps": [
     "lexikon",
     "repertorium",
-    "erepertorium"
+    "erepertorium",
+    "guterhoffnung"
    ]
   },
   {
