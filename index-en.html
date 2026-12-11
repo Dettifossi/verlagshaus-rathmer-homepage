@@ -147,7 +147,7 @@
 <section id="appfinder" aria-labelledby="af-titel">
 <style>#appfinder{max-width:1080px;margin:0 auto;padding:3.5rem 1.5rem;color:#1b1a16}#appfinder h2{text-align:center;font-weight:400;font-size:clamp(1.8rem,4vw,2.5rem);margin:0 0 .8rem}#appfinder .af-intro{text-align:center;max-width:640px;margin:0 auto 2rem}#appfinder .af-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.4rem}#appfinder .af-card{background:#fffdf7;border-top:2px solid #c9a84c;padding:1.5rem;box-shadow:0 4px 18px rgba(0,0,0,.06)}#appfinder img{width:64px;height:64px;object-fit:contain;border-radius:14px}#appfinder .af-fuer{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700;margin:1rem 0 0}#appfinder h3{font-size:1.2rem;margin:.5rem 0}#appfinder .af-titel{font-style:italic}#appfinder .af-btn{display:inline-block;border:1px solid #c9a84c;padding:.55rem 1.2rem;color:inherit;text-decoration:none;font-weight:700;font-size:.9rem}#appfinder .af-mehr{margin-top:1rem;font-size:.92rem;line-height:1.5}#appfinder .af-mehr a,#appfinder .af-intro a{color:inherit;text-decoration:underline}</style>
   <h2 id="af-titel">Which app is right for me?</h2>
-  <p class="af-intro">A title alone often says little. Here are six starting points, each with an app to begin with. All other apps are on the <a href="#apps">app shelf</a>.</p>
+  <p class="af-intro">A title alone often says little. Here are six starting points, each with an app to begin with. All other apps are on the <a href="#apps">app shelf</a>. Prefer to be taken by the hand? The free <a href="wegbegleiter-en.html">Companion</a> names a first step for you.</p>
   <div class="af-grid">
       <div class="af-card">
         <img src="images/icons/balken-app.png" alt="">
@@ -321,9 +321,8 @@
 </script>
 <script src="entwurf.js?v=27"></script>
 <script src="buecher-daten.js?v=2"></script>
-<script src="buecherwand-bilder.js?v=2"></script><script src="buecherwand.js?v=1"></script><!-- Musik-Player -->
-<div id="yt-player-wrap" style="display:none;"></div>
-<button id="music-btn" title="Jazz music by the author Detlef Rathmer" aria-label="Music on/off">
+<script src="buecherwand-bilder.js?v=2"></script><script src="buecherwand.js?v=1"></script><!-- Musik-Player: sieben ruhige Jazz-Stücke zum Aufklappen (Auswahl durch den Leser) -->
+<button id="music-btn" title="Jazz music by the author Detlef Rathmer" aria-label="Open music selection" aria-expanded="false" aria-controls="music-panel">
   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
     <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
     <path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>
@@ -331,49 +330,65 @@
   </svg>
   <span class="music-label">Jazz music</span>
 </button>
+<div id="music-panel" hidden role="region" aria-label="Seven calm jazz pieces by the author">
+  <p class="mp-h">Seven calm jazz pieces by the author</p>
+  <ul><li><button type="button" data-i="0"><span class="mp-pl" aria-hidden="true">▶</span><span class="mp-t">Footsteps through Velvet Streets</span><small>2:59</small></button></li><li><button type="button" data-i="1"><span class="mp-pl" aria-hidden="true">▶</span><span class="mp-t">No Answers, Just Light</span><small>2:59</small></button></li><li><button type="button" data-i="2"><span class="mp-pl" aria-hidden="true">▶</span><span class="mp-t">The Silence Between Our Words</span><small>3:01</small></button></li><li><button type="button" data-i="3"><span class="mp-pl" aria-hidden="true">▶</span><span class="mp-t">Syncopated Journeys</span><small>2:58</small></button></li><li><button type="button" data-i="4"><span class="mp-pl" aria-hidden="true">▶</span><span class="mp-t">Between the Clocks and the Sky</span><small>3:06</small></button></li><li><button type="button" data-i="5"><span class="mp-pl" aria-hidden="true">▶</span><span class="mp-t">Stillness Holds the Sky</span><small>3:48</small></button></li><li><button type="button" data-i="6"><span class="mp-pl" aria-hidden="true">▶</span><span class="mp-t">Where Silence Used to Breathe</span><small>4:55</small></button></li></ul>
+  <p class="mp-f"><a href="sound-compass-app.html">More in the Sound Compass →</a></p>
+</div>
+<style>
+#music-panel{position:absolute;z-index:1300;width:min(19rem,calc(100vw - 1.4rem));background:var(--anthracite);color:var(--cream);border:1px solid var(--gold-dark);border-radius:1rem;padding:.8rem .8rem .7rem;box-shadow:0 10px 28px rgba(0,0,0,.35);font-family:inherit}
+#music-panel[hidden]{display:none}
+#music-panel .mp-h{margin:0 0 .5rem;font-size:.9rem;color:var(--gold);letter-spacing:.02em}
+#music-panel ul{list-style:none;margin:0;padding:0}
+#music-panel li button{display:flex;align-items:center;gap:.6rem;width:100%;text-align:left;font:inherit;font-size:.9rem;color:var(--cream);background:rgba(255,255,255,.06);border:1px solid transparent;border-radius:.6rem;padding:.45rem .6rem;margin-bottom:.3rem;cursor:pointer}
+#music-panel li button:hover{background:rgba(255,255,255,.12)}
+#music-panel li button.on{border-color:var(--gold)}
+#music-panel .mp-pl{flex:none;width:1.5rem;height:1.5rem;border-radius:50%;background:var(--cream);color:var(--anthracite);display:grid;place-items:center;font-size:.6rem}
+#music-panel .mp-t{flex:1;line-height:1.2}
+#music-panel small{opacity:.7;font-size:.75rem}
+#music-panel .mp-f{margin:.4rem 0 0;text-align:center;font-size:.8rem}
+#music-panel .mp-f a{color:var(--gold)}
+</style>
 <script>
 (function() {
-  var btn = document.getElementById('music-btn');
-  var player = null, loading = false, wantPlay = false;
-  var PLAYLIST_ID = 'PLTDzuuiVuaI8o1UyclkxRxbTSOSvyR7mi';
-  var L = { on: 'Music playing', off: 'Jazz music', load: 'Loading …', tap: 'Tap to play' };
-  var iconOn = '<polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>';
-  var iconOff = '<polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/>';
-
-  function isPlaying() { try { return player && player.getPlayerState && player.getPlayerState() === 1; } catch (e) { return false; } }
-  function ui(state) {
-    btn.querySelector('svg').innerHTML = state === 'on' ? iconOn : iconOff;
-    btn.querySelector('.music-label').textContent = state === 'on' ? L.on : (state === 'tap' ? L.tap : (state === 'load' ? L.load : L.off));
-  }
-  function loadApi() {
-    if (document.getElementById('yt-api-script')) return;
-    var s = document.createElement('script');
-    s.id = 'yt-api-script';
-    s.src = 'https://www.youtube.com/iframe_api';
-    document.head.appendChild(s);
-  }
-  window.onYouTubeIframeAPIReady = function() {
-    player = new YT.Player('yt-player-wrap', {
-      height: '1', width: '1',
-      playerVars: { listType: 'playlist', list: PLAYLIST_ID, autoplay: 1, controls: 0, loop: 1, playsinline: 1 },
-      events: {
-        onReady: function(e) {
-          e.target.playVideo();
-          // Handy-Browser erlauben den Start oft nur direkt nach einem Tipp: dann zweiten Tipp anbieten
-          setTimeout(function() { ui(isPlaying() ? 'on' : 'tap'); }, 1800);
-        },
-        onStateChange: function(e) { if (e.data === 1) ui('on'); else if (e.data === 2) ui('off'); }
-      }
-    });
-  };
-  btn.addEventListener('click', function() {
-    if (!player) {
-      if (!loading) { loading = true; ui('load'); loadApi(); }
-      return;
+  var btn = document.getElementById('music-btn'), panel = document.getElementById('music-panel');
+  var IDS = [802,803,835,1522,1738,1759,805], L = { on: 'Music playing', off: 'Jazz music' };
+  var audio = new Audio(), cur = -1;
+  audio.preload = 'none';
+  function sync() {
+    var playing = !audio.paused;
+    btn.querySelector('.music-label').textContent = playing ? L.on : L.off;
+    var rows = panel.querySelectorAll('li button');
+    for (var i = 0; i < rows.length; i++) {
+      rows[i].classList.toggle('on', i === cur);
+      rows[i].querySelector('.mp-pl').textContent = (i === cur && playing) ? '❚❚' : '▶';
     }
-    if (isPlaying()) { player.pauseVideo(); ui('off'); }
-    else { player.playVideo(); ui('on'); }
+  }
+  function play(i) {
+    if (i === cur) { if (audio.paused) audio.play(); else audio.pause(); return; }
+    cur = (i + IDS.length) % IDS.length;
+    audio.src = 'audio/jazz/' + IDS[cur] + '.m4a';
+    audio.play().catch(function() {});
+  }
+  function place() {
+    var r = btn.getBoundingClientRect();
+    panel.style.left = Math.max(8, r.left + window.pageXOffset) + 'px';
+    panel.style.top = (r.bottom + window.pageYOffset + 8) + 'px';
+  }
+  function open(on) {
+    panel.hidden = !on; btn.setAttribute('aria-expanded', on ? 'true' : 'false');
+    if (on) place();
+  }
+  btn.addEventListener('click', function(e) { e.stopPropagation(); open(panel.hidden); });
+  panel.addEventListener('click', function(e) {
+    e.stopPropagation();
+    var b = e.target.closest('li button'); if (b) play(+b.getAttribute('data-i'));
   });
+  document.addEventListener('click', function() { if (!panel.hidden) open(false); });
+  document.addEventListener('keydown', function(e) { if (e.key === 'Escape' && !panel.hidden) { open(false); btn.focus(); } });
+  window.addEventListener('resize', function() { if (!panel.hidden) place(); });
+  audio.addEventListener('ended', function() { play(cur + 1); });
+  audio.addEventListener('play', sync); audio.addEventListener('pause', sync);
 })();
 </script>
 <!-- Greeting voice: only on request (button), never automatic -->
