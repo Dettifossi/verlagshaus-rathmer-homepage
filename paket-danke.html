@@ -9,6 +9,13 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap">
   <link rel="stylesheet" href="styles.css?v=24">
+<style>/* Handy-Kopfleiste: nichts ragt nach rechts über den Bildschirm hinaus */
+.nav-inner{align-items:center}
+@media(max-width:560px){.nav-inner{flex-wrap:nowrap!important;gap:.35rem}.site-switcher__btn{padding:.32rem .6rem!important;font-size:.72rem!important;white-space:nowrap}.nav-toggle{flex:none}}
+@media(max-width:760px){.nav-inner{grid-template-columns:minmax(0,1fr) auto auto!important;gap:.45rem!important}}
+@media(max-width:480px){.nav-logo-url{display:none}}
+@media(max-width:400px){.site-switcher__btn{padding:.3rem .5rem!important;font-size:.7rem!important}}
+body{overflow-x:clip}</style>
 </head>
 <body>
 
