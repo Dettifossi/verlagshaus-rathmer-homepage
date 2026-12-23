@@ -413,14 +413,14 @@
   },
   "tritypen": {
    "name": "Tritypen des Enneagramms",
-   "name_en": "Enneagram Tritypes",
+   "name_en": "27 Enneagram Type Trios",
    "rolle": "Bauch, Herz und Kopf",
    "rolle_en": "Gut, heart and head",
    "icon": "images/icons/tritypen-des-enneagramms.png",
    "schild": "Dreiklang",
    "schild_en": "Triad",
    "kurz": "Alle 27 Tritypen: wer führt und wofür man Sie halten kann.",
-   "kurz_en": "All 27 tritypes: who leads and what people may take you for.",
+   "kurz_en": "All 27 type trios: who leads and what people may take you for.",
    "href": "tritypen-des-enneagramms-app.html",
    "href_en": "tritypen-enneagram-app.html"
   },
