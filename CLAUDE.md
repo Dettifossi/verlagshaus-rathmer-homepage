@@ -33,3 +33,7 @@ Querverlinkt mit der Naturheilpraxis-Website (Site-Switcher).
 - GitHub Pages ist kostenlos und hat **keine monatliche Build-Minuten-Grenze** (anders als Netlify). Eine frühere, parallele Netlify-Anbindung wurde abgeklemmt — DNS zeigt auf GitHub Pages.
 - Trotzdem sinnvoll: **Änderungen bündeln** und das Repo **schlank halten** (Historie squash-bereinigt; keine großen Bild-Archive oder Dubletten committen).
 - `robots.txt` + `sitemap.xml` vorhanden — bei neuen Inhaltsseiten die Sitemap ergänzen.
+
+## Suche
+- Suchfeld unter dem Menü: `suche.js`, Index `suche-de.json`/`suche-en.json`.
+- **Nach neuen oder geänderten Seiten (Buch, App, Preis):** `python3 tools/suche_bauen.py` (baut den Index neu und bindet das Skript in neue Seiten ein), dann alles mit committen. Bei Änderungen an `suche.js` die Version `V` im Werkzeug erhöhen und die `?v=` in den Seiten nachziehen.
