@@ -1180,6 +1180,7 @@
    "schild": "Gestalten",
    "schild_en": "Figures",
    "href": "biblische-gestalten-app.html",
+   "href_en": "biblical-figures-app.html",
    "rolle": "App aus dem Verlag",
    "rolle_en": "App from the publisher",
    "text": "27 Gestalten aus dem Neuen Testament, zum Lesen und Anhören.",
@@ -1834,6 +1835,10 @@
    "stille"
   ],
   "biblische-gestalten-app.html": [
+   "subtypen",
+   "kompass"
+  ],
+  "biblical-figures-app.html": [
    "subtypen",
    "kompass"
   ]
