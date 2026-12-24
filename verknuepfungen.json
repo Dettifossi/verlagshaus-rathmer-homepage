@@ -1170,6 +1170,20 @@
    "text_en": "In good hope through pregnancy and birth.",
    "preis": "12,99 € Einführungspreis, später 14,99 €",
    "preis_en": "€12.99 introductory price, later €14.99"
+  },
+  "biblisch": {
+   "name": "Biblische Gestalten – App-Hörbuch",
+   "name_en": "Biblical Figures – app audiobook",
+   "icon": "images/icons/biblische-gestalten.png",
+   "kurz": "27 Gestalten aus dem Neuen Testament im Spiegel der 27 Subtypen.",
+   "kurz_en": "27 figures from the New Testament in the mirror of the 27 subtypes.",
+   "schild": "Gestalten",
+   "schild_en": "Figures",
+   "href": "biblische-gestalten-app.html",
+   "rolle": "App aus dem Verlag",
+   "rolle_en": "App from the publisher",
+   "text": "27 Gestalten aus dem Neuen Testament, zum Lesen und Anhören.",
+   "text_en": "27 figures from the New Testament, to read and listen to."
   }
  },
  "kategorien": {
@@ -1568,6 +1582,11 @@
    "balken",
    "typenblick",
    "kompass"
+  ],
+  "die-27-gesichter-der-seele-ein-psychologischer-subtypenroman": [
+   "biblisch",
+   "subtypen",
+   "kompass"
   ]
  },
  "seiten": {
@@ -1813,6 +1832,10 @@
   "sleep-well-app.html": [
    "autogen",
    "stille"
+  ],
+  "biblische-gestalten-app.html": [
+   "subtypen",
+   "kompass"
   ]
  },
  "praxis_seiten": {
