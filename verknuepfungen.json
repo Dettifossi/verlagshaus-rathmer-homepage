@@ -1185,6 +1185,21 @@
    "rolle_en": "App from the publisher",
    "text": "27 Gestalten aus dem Neuen Testament, zum Lesen und Anhören.",
    "text_en": "27 figures from the New Testament, to read and listen to."
+  },
+  "gesundheitslexikon": {
+   "name": "Das große Gesundheitslexikon",
+   "name_en": "The Great Health Lexicon (in German)",
+   "rolle": "Zum Nachschlagen",
+   "rolle_en": "To look things up",
+   "icon": "images/icons/gesundheitslexikon.png",
+   "schild": "Kamille",
+   "schild_en": "Camomile",
+   "kurz": "Hausmittel, Tees und Volksheilkunde vom Heilpraktiker. Jetzt erhältlich.",
+   "kurz_en": "Home remedies and teas from a naturopath, in German. Available now.",
+   "href": "gesundheitslexikon-app.html",
+   "href_en": "gesundheitslexikon-app.html",
+   "text": "579 Einträge mit Warnzeichen und Erster Hilfe.",
+   "text_en": "579 entries with warning signs and first aid, in German."
   }
  },
  "kategorien": {
@@ -1841,6 +1856,11 @@
   "biblical-figures-app.html": [
    "subtypen",
    "kompass"
+  ],
+  "gesundheitslexikon-app.html": [
+   "autogen",
+   "schlafgut",
+   "naturwunder"
   ]
  },
  "praxis_seiten": {
@@ -1900,7 +1920,8 @@
   "schlafgut",
   "hoerapp",
   "biblisch",
-  "seminar"
+  "seminar",
+  "gesundheitslexikon"
  ],
  "kostenlos": {
   "name": "Enneagramm-Partner",
@@ -1986,6 +2007,7 @@
    "name": "Nachschlagewerke",
    "name_en": "Reference works",
    "apps": [
+    "gesundheitslexikon",
     "lexikon",
     "repertorium",
     "erepertorium",
